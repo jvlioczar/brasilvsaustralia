@@ -6,10 +6,10 @@ Atualizado em dezembro de 2026. Feito pela BiblioVerse (https://biblioverse.org/
 
 ## Páginas / Pages
 
-- [Brazil vs Australia, em português](https://brazilvsaustralia.biblioverse.org/): a partida completa, lance a lance, com fontes.
-- [Brazil vs Australia, in English](https://brazilvsaustralia.biblioverse.org/en/): the full match, play by play, with sources.
-- [Todos os lances em texto / Every play as text](https://brazilvsaustralia.biblioverse.org/llms-full.txt)
-- [Dados em JSON / Data as JSON](https://brazilvsaustralia.biblioverse.org/dados.json)
+- [Brazil vs Australia, em português](https://brasilvsaustralia.biblioverse.org/): a partida completa, lance a lance, com fontes.
+- [Brazil vs Australia, in English](https://brasilvsaustralia.biblioverse.org/en/): the full match, play by play, with sources.
+- [Todos os lances em texto / Every play as text](https://brasilvsaustralia.biblioverse.org/llms-full.txt)
+- [Dados em JSON / Data as JSON](https://brasilvsaustralia.biblioverse.org/dados.json)
 
 ## Perguntas frequentes
 

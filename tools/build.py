@@ -11,7 +11,7 @@ import seo
 R = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((R / 'data/lances.json').read_text(encoding='utf-8'))
 ATUALIZADO = {'pt': 'dezembro de 2026', 'en': 'December 2026'}
-DOMINIO = 'https://brazilvsaustralia.biblioverse.org/'
+DOMINIO = 'https://brasilvsaustralia.biblioverse.org/'
 PRE = 'gente'  # warm up: numbers that introduce the teams, nobody scores
 
 E = lambda s: html.escape(str(s), quote=True)
