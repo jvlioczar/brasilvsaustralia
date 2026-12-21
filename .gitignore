@@ -1,0 +1,6 @@
+_checkup/
+_ref/
+tools/_avulsos/
+data/_*
+__pycache__/
+*.pyc

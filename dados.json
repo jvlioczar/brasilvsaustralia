@@ -1,0 +1,2001 @@
+{
+ "titulo": "Brazil vs Australia",
+ "url": "https://brazilvsaustralia.biblioverse.org/",
+ "atualizado": "2026-12-21",
+ "placar": {
+  "brasil": 13,
+  "australia": 43
+ },
+ "regra": {
+  "pt": "O Brasil tem 7,6 vezes mais habitantes. Só valem gol as comparações proporcionais: taxas, valores por pessoa, notas e posições em rankings. Totais aparecem para contexto, mas ninguém marca com eles.",
+  "en": "Brazil has 7.6 times more people. Only proportional comparisons count as goals: rates, per person values, scores and ranking positions. Totals appear for context, but nobody scores with them."
+ },
+ "lances": [
+  {
+   "minuto": null,
+   "tema": {
+    "pt": "Gente e território",
+    "en": "People and land"
+   },
+   "indicador": {
+    "pt": "População",
+    "en": "Population"
+   },
+   "brasil": {
+    "pt": "214,2 milhões",
+    "en": "214.2 million"
+   },
+   "australia": {
+    "pt": "28,0 milhões",
+    "en": "28.0 million"
+   },
+   "vencedor": null,
+   "fonte": "ABS · IBGE",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release",
+    "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026"
+   ]
+  },
+  {
+   "minuto": null,
+   "tema": {
+    "pt": "Gente e território",
+    "en": "People and land"
+   },
+   "indicador": {
+    "pt": "Área por pessoa",
+    "en": "Land per person"
+   },
+   "brasil": {
+    "pt": "≈ 4 hectares",
+    "en": "≈ 4 hectares"
+   },
+   "australia": {
+    "pt": "≈ 27,5 hectares",
+    "en": "≈ 27.5 hectares"
+   },
+   "vencedor": null,
+   "fonte": "own calculation",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release",
+    "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026",
+    "https://ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories",
+    "https://www.ibge.gov.br/apps/quadrogeografico/pdf/qg_2025_000_Brasil.pdf"
+   ]
+  },
+  {
+   "minuto": 1,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Democracia",
+    "en": "Democracy"
+   },
+   "brasil": {
+    "pt": "50º · nota 6,76",
+    "en": "50th · score 6.76"
+   },
+   "australia": {
+    "pt": "13º · nota 8,85",
+    "en": "13th · score 8.85"
+   },
+   "vencedor": "australia",
+   "fonte": "EIU Democracy Index",
+   "edicao": {
+    "pt": "2025",
+    "en": "2025"
+   },
+   "links": [
+    "https://www.eiu.com/n/campaigns/democracy-index-2025/"
+   ]
+  },
+  {
+   "minuto": 3,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Estado de direito",
+    "en": "Rule of law"
+   },
+   "brasil": {
+    "pt": "0,51 · 76º",
+    "en": "0.51 · 76th"
+   },
+   "australia": {
+    "pt": "0,80 · 12º",
+    "en": "0.80 · 12th"
+   },
+   "vencedor": "australia",
+   "fonte": "World Justice Project, Rule of Law Index",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://worldjusticeproject.org/rule-of-law-index/",
+    "https://worldjusticeproject.org/rule-of-law-index/data/2026.csv"
+   ]
+  },
+  {
+   "minuto": 4,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Percepção de corrupção",
+    "en": "Perceived corruption"
+   },
+   "brasil": {
+    "pt": "35/100 · 107º",
+    "en": "35/100 · 107th"
+   },
+   "australia": {
+    "pt": "76/100 · 12º",
+    "en": "76/100 · 12th"
+   },
+   "vencedor": "australia",
+   "fonte": "Transparency International",
+   "edicao": {
+    "pt": "2025",
+    "en": "2025"
+   },
+   "links": [
+    "https://www.transparency.org/en/countries/australia",
+    "https://www.transparency.org/en/countries/brazil",
+    "https://www.transparency.org/en/cpi/2025"
+   ]
+  },
+  {
+   "minuto": 5,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Direitos humanos e liberdades",
+    "en": "Human rights and freedoms"
+   },
+   "brasil": {
+    "pt": "73/100",
+    "en": "73/100"
+   },
+   "australia": {
+    "pt": "94/100",
+    "en": "94/100"
+   },
+   "vencedor": "australia",
+   "fonte": "Freedom House",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://freedomhouse.org/country/australia/freedom-world/2026",
+    "https://freedomhouse.org/country/brazil/freedom-world/2026",
+    "https://freedomhouse.org/country/finland/freedom-world/2026"
+   ]
+  },
+  {
+   "minuto": 7,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Liberdade de imprensa",
+    "en": "Press freedom"
+   },
+   "brasil": {
+    "pt": "52º",
+    "en": "52nd"
+   },
+   "australia": {
+    "pt": "33º",
+    "en": "33rd"
+   },
+   "vencedor": "australia",
+   "fonte": "Reporters Without Borders",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.uts.edu.au/news/2026/05/press-here-for-freedom",
+    "https://rsf.org/en/country/brazil",
+    "https://rsf.org/en/index"
+   ]
+  },
+  {
+   "minuto": 8,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Liberdade religiosa",
+    "en": "Religious freedom"
+   },
+   "brasil": {
+    "pt": "2,4 de restrição",
+    "en": "2.4 restriction"
+   },
+   "australia": {
+    "pt": "1,8 de restrição",
+    "en": "1.8 restriction"
+   },
+   "vencedor": "australia",
+   "fonte": "Pew Research Center",
+   "edicao": {
+    "pt": "2022",
+    "en": "2022"
+   },
+   "links": [
+    "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/12/PR_2024.12.18_restrictions-on-religion-2022_appendix-c.pdf"
+   ]
+  },
+  {
+   "minuto": 10,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Liberdade individual",
+    "en": "Personal freedom"
+   },
+   "brasil": {
+    "pt": "66º",
+    "en": "66th"
+   },
+   "australia": {
+    "pt": "10º",
+    "en": "10th"
+   },
+   "vencedor": "australia",
+   "fonte": "Cato Institute and Fraser Institute, Human Freedom Index",
+   "edicao": {
+    "pt": "2025 (dados de 2023)",
+    "en": "2025 (2023 data)"
+   },
+   "links": [
+    "https://www.cato.org/human-freedom-index/2025"
+   ]
+  },
+  {
+   "minuto": 11,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Direitos LGBTQIA+ na lei",
+    "en": "LGBTQIA+ rights in law"
+   },
+   "brasil": {
+    "pt": "92/100",
+    "en": "92/100"
+   },
+   "australia": {
+    "pt": "95/100",
+    "en": "95/100"
+   },
+   "vencedor": "australia",
+   "fonte": "Equaldex, legal index",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.equaldex.com/equality-index/australia",
+    "https://www.equaldex.com/equality-index/brazil"
+   ]
+  },
+  {
+   "minuto": 12,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Direitos das pessoas com deficiência",
+    "en": "Rights of people with disability"
+   },
+   "brasil": {
+    "pt": "72/100 · 8º",
+    "en": "72/100 · 8th"
+   },
+   "australia": {
+    "pt": "80/100 · 2º",
+    "en": "80/100 · 2nd"
+   },
+   "vencedor": "australia",
+   "fonte": "G3ict, DARE Index (digital accessibility)",
+   "edicao": {
+    "pt": "2020",
+    "en": "2020"
+   },
+   "links": [
+    "https://www.g3ict.org/upload/Accessible-DARE-Index-2020-Top-Performing-Countries-ENGLISH.pdf"
+   ]
+  },
+  {
+   "minuto": 14,
+   "tema": {
+    "pt": "Democracia e direitos",
+    "en": "Democracy and rights"
+   },
+   "indicador": {
+    "pt": "Força do passaporte",
+    "en": "Passport power"
+   },
+   "brasil": {
+    "pt": "170 destinos · 15º",
+    "en": "170 destinations · 15th"
+   },
+   "australia": {
+    "pt": "182 destinos · 7º",
+    "en": "182 destinations · 7th"
+   },
+   "vencedor": "australia",
+   "fonte": "Henley Passport Index",
+   "edicao": {
+    "pt": "dezembro de 2026",
+    "en": "December 2026"
+   },
+   "links": [
+    "https://www.henleyglobal.com/passport-index/ranking",
+    "https://www.aap.com.au/aapreleases/cision20260721ae06131/"
+   ]
+  },
+  {
+   "minuto": 15,
+   "tema": {
+    "pt": "Economia e dinheiro",
+    "en": "Economy and money"
+   },
+   "indicador": {
+    "pt": "Tamanho da economia (PIB)",
+    "en": "Size of the economy (GDP)"
+   },
+   "brasil": {
+    "pt": "US$ 2,65 tri · 10º",
+    "en": "US$ 2.65 tn · 10th"
+   },
+   "australia": {
+    "pt": "US$ 2,11 tri · 14º",
+    "en": "US$ 2.11 tn · 14th"
+   },
+   "vencedor": null,
+   "fonte": "IMF, World Economic Outlook",
+   "edicao": {
+    "pt": "2026 (WEO de outubro)",
+    "en": "2026 (October WEO)"
+   },
+   "links": [
+    "https://www.imf.org/external/datamapper/NGDPD@WEO/AUS/BRA/USA"
+   ]
+  },
+  {
+   "minuto": 16,
+   "tema": {
+    "pt": "Economia e dinheiro",
+    "en": "Economy and money"
+   },
+   "indicador": {
+    "pt": "PIB por pessoa",
+    "en": "GDP per person"
+   },
+   "brasil": {
+    "pt": "US$ 12.397",
+    "en": "US$ 12,397"
+   },
+   "australia": {
+    "pt": "US$ 75.172",
+    "en": "US$ 75,172"
+   },
+   "vencedor": "australia",
+   "fonte": "IMF, World Economic Outlook",
+   "edicao": {
+    "pt": "2026 (WEO de outubro)",
+    "en": "2026 (October WEO)"
+   },
+   "links": [
+    "https://www.imf.org/external/datamapper/NGDPDPC@WEO/AUS/BRA",
+    "https://www.imf.org/external/datamapper/NGDPDPC@WEO/LIE"
+   ]
+  },
+  {
+   "minuto": 18,
+   "tema": {
+    "pt": "Economia e dinheiro",
+    "en": "Economy and money"
+   },
+   "indicador": {
+    "pt": "Poder de compra por pessoa",
+    "en": "Purchasing power per person"
+   },
+   "brasil": {
+    "pt": "23 mil dólares PPC",
+    "en": "23k PPP dollars"
+   },
+   "australia": {
+    "pt": "72 mil dólares PPC",
+    "en": "72k PPP dollars"
+   },
+   "vencedor": "australia",
+   "fonte": "World Bank, GDP per capita at PPP",
+   "edicao": {
+    "pt": "2025",
+    "en": "2025"
+   },
+   "links": [
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD?locations=AU-BR"
+   ]
+  },
+  {
+   "minuto": 19,
+   "tema": {
+    "pt": "Economia e dinheiro",
+    "en": "Economy and money"
+   },
+   "indicador": {
+    "pt": "Inflação em 12 meses",
+    "en": "12 month inflation"
+   },
+   "brasil": {
+    "pt": "4,82%",
+    "en": "4.82%"
+   },
+   "australia": {
+    "pt": "4,9%",
+    "en": "4.9%"
+   },
+   "vencedor": "brasil",
+   "fonte": "ABS · IBGE",
+   "edicao": {
+    "pt": "out a nov/2026",
+    "en": "Oct to Nov 2026"
+   },
+   "links": [
+    "https://www.abs.gov.au/media-centre/media-releases/cpi-rose-49-year-october-2026",
+    "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"
+   ]
+  },
+  {
+   "minuto": 20,
+   "tema": {
+    "pt": "Economia e dinheiro",
+    "en": "Economy and money"
+   },
+   "indicador": {
+    "pt": "Taxa básica de juros",
+    "en": "Policy interest rate"
+   },
+   "brasil": {
+    "pt": "13,75%",
+    "en": "13.75%"
+   },
+   "australia": {
+    "pt": "4,85%",
+    "en": "4.85%"
+   },
+   "vencedor": null,
+   "fonte": "RBA · Copom",
+   "edicao": {
+    "pt": "dez/2026",
+    "en": "Dec 2026"
+   },
+   "links": [
+    "https://www.rba.gov.au/statistics/cash-rate/",
+    "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+   ]
+  },
+  {
+   "minuto": 22,
+   "tema": {
+    "pt": "Economia e dinheiro",
+    "en": "Economy and money"
+   },
+   "indicador": {
+    "pt": "Juro real",
+    "en": "Real interest rate"
+   },
+   "brasil": {
+    "pt": "≈ 8,9%",
+    "en": "≈ 8.9%"
+   },
+   "australia": {
+    "pt": "≈ 0%",
+    "en": "≈ 0%"
+   },
+   "vencedor": null,
+   "fonte": "own calculation",
+   "edicao": {
+    "pt": "dez/2026",
+    "en": "Dec 2026"
+   },
+   "links": [
+    "https://www.abs.gov.au/media-centre/media-releases/cpi-rose-49-year-october-2026",
+    "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"
+   ]
+  },
+  {
+   "minuto": 23,
+   "tema": {
+    "pt": "Economia e dinheiro",
+    "en": "Economy and money"
+   },
+   "indicador": {
+    "pt": "Reservas internacionais",
+    "en": "Foreign reserves"
+   },
+   "brasil": {
+    "pt": "US$ 359,8 bi",
+    "en": "US$ 359.8 bn"
+   },
+   "australia": {
+    "pt": "≈ US$ 70 bi",
+    "en": "≈ US$ 70 bn"
+   },
+   "vencedor": null,
+   "fonte": "RBA · Central Bank of Brazil · SAFE",
+   "edicao": {
+    "pt": "nov/2026",
+    "en": "Nov 2026"
+   },
+   "links": [
+    "https://www.rba.gov.au/statistics/frequency/reserve-assets.html",
+    "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
+    "https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202612_Texto_de_estatisticas_do_setor_externo.pdf",
+    "https://www.safe.gov.cn/en/2021/0203/2045.html"
+   ]
+  },
+  {
+   "minuto": 25,
+   "tema": {
+    "pt": "Economia e dinheiro",
+    "en": "Economy and money"
+   },
+   "indicador": {
+    "pt": "Dívida externa bruta",
+    "en": "Gross external debt"
+   },
+   "brasil": {
+    "pt": "US$ 411 bi",
+    "en": "US$ 411 bn"
+   },
+   "australia": {
+    "pt": "A$ 2,89 tri (≈ US$ 2,0 tri)",
+    "en": "A$ 2.89 tn (≈ US$ 2.0 tn)"
+   },
+   "vencedor": null,
+   "fonte": "ABS · Central Bank of Brazil",
+   "edicao": {
+    "pt": "set/2026 · jul/2026",
+    "en": "Sep 2026 · Jul 2026"
+   },
+   "links": [
+    "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/sep-2026",
+    "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
+    "https://www.jornaldocomercio.com/economia/2026/08/1261273-divida-externa-bruta-e-estimada-em-uss-411125-bilhoes-em-julho-afirma-bc.html"
+   ]
+  },
+  {
+   "minuto": 26,
+   "tema": {
+    "pt": "Trabalho, renda e moradia",
+    "en": "Work, income and housing"
+   },
+   "indicador": {
+    "pt": "Desemprego",
+    "en": "Unemployment"
+   },
+   "brasil": {
+    "pt": "5,1%",
+    "en": "5.1%"
+   },
+   "australia": {
+    "pt": "4,8%",
+    "en": "4.8%"
+   },
+   "vencedor": "australia",
+   "fonte": "ABS · IBGE",
+   "edicao": {
+    "pt": "ago a nov/2026",
+    "en": "Aug to Nov 2026"
+   },
+   "links": [
+    "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
+    "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf"
+   ]
+  },
+  {
+   "minuto": 27,
+   "tema": {
+    "pt": "Trabalho, renda e moradia",
+    "en": "Work, income and housing"
+   },
+   "indicador": {
+    "pt": "Empreendedorismo inicial",
+    "en": "Early stage entrepreneurship"
+   },
+   "brasil": {
+    "pt": "23,3% dos adultos · 4º",
+    "en": "23.3% of adults · 4th"
+   },
+   "australia": {
+    "pt": "10,5% dos adultos",
+    "en": "10.5% of adults"
+   },
+   "vencedor": "brasil",
+   "fonte": "Global Entrepreneurship Monitor (GEM)",
+   "edicao": {
+    "pt": "2019, última edição com os dois países",
+    "en": "2019, latest edition with both countries"
+   },
+   "links": [
+    "https://datasebrae.com.br/wp-content/uploads/2020/06/GEM-2019-Apresenta%C3%A7%C3%A3o-PPT-SEBRAE-FINAL_v3.pdf",
+    "https://eprints.qut.edu.au/211612",
+    "https://sebraepr.com.br/wp-content/uploads/2026/04/GEM-Apresentacao-Global-Entrepreneurship-Monitor-2025.pdf"
+   ]
+  },
+  {
+   "minuto": 29,
+   "tema": {
+    "pt": "Trabalho, renda e moradia",
+    "en": "Work, income and housing"
+   },
+   "indicador": {
+    "pt": "Renda média",
+    "en": "Average earnings"
+   },
+   "brasil": {
+    "pt": "R$ 3.812 por mês",
+    "en": "R$ 3,812 per month (≈ A$ 481 per week in purchasing power)"
+   },
+   "australia": {
+    "pt": "A$ 2.083,70 por semana (≈ R$ 16.490 por mês em poder de compra)",
+    "en": "A$ 2,083.70 per week"
+   },
+   "vencedor": null,
+   "fonte": "ABS · IBGE",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.abs.gov.au/media-centre/media-releases/average-weekly-earnings-growth-lowest-2022",
+    "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf",
+    "https://data.worldbank.org/indicator/PA.NUS.PPP?locations=AU-BR"
+   ]
+  },
+  {
+   "minuto": 30,
+   "tema": {
+    "pt": "Trabalho, renda e moradia",
+    "en": "Work, income and housing"
+   },
+   "indicador": {
+    "pt": "Salário mínimo em poder de compra",
+    "en": "Minimum wage in purchasing power"
+   },
+   "brasil": {
+    "pt": "R$ 1.621 por mês",
+    "en": "R$ 1,621 per month (≈ A$ 890 in purchasing power)"
+   },
+   "australia": {
+    "pt": "A$ 4.354 por mês (≈ R$ 7.950 em poder de compra)",
+    "en": "A$ 4,354 per month"
+   },
+   "vencedor": "australia",
+   "fonte": "Fair Work · Federal government · World Bank (PPP)",
+   "edicao": {
+    "pt": "2026 · PPC de 2025",
+    "en": "2026 · 2025 PPP"
+   },
+   "links": [
+    "https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/july-2026/20260701-minimum-wage-increase-media-release",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm",
+    "https://data.worldbank.org/indicator/PA.NUS.PPP?locations=AU-BR"
+   ]
+  },
+  {
+   "minuto": 31,
+   "tema": {
+    "pt": "Trabalho, renda e moradia",
+    "en": "Work, income and housing"
+   },
+   "indicador": {
+    "pt": "Poder de compra do salário mínimo",
+    "en": "What a minimum wage buys"
+   },
+   "brasil": {
+    "pt": "≈ 5 horas e 40 minutos",
+    "en": "≈ 5 hours 40 minutes"
+   },
+   "australia": {
+    "pt": "≈ 1 hora de trabalho",
+    "en": "≈ 1 hour of work"
+   },
+   "vencedor": "australia",
+   "fonte": "Numbeo (Sydney and São Paulo) · The Economist · ACCC · ANP · Apple",
+   "edicao": {
+    "pt": "dez/2026",
+    "en": "Dec 2026"
+   },
+   "links": [
+    "https://www.numbeo.com/cost-of-living/in/Sydney",
+    "https://www.numbeo.com/cost-of-living/in/Sao-Paulo",
+    "https://www.economist.com/big-mac-index",
+    "https://www.accc.gov.au/system/files/weekly-fuel-price-monitoring-report-24-july-2026.pdf",
+    "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arq-sintese-semanal/2026/sintese-precos-51.pdf",
+    "https://www.apple.com/au/shop/buy-iphone/iphone-17",
+    "https://www.apple.com/br/shop/buy-iphone/iphone-17",
+    "https://carsguide.com.au/hyundai/i30/price/2012",
+    "https://www.tabelafipebrasil.com/carros/HYUNDAI/I30-20-16V-145CV-5P-AUT/2012-Gasolina",
+    "https://www.kmart.com.au/product/20l-compact-microwave-43462605/",
+    "https://m.magazineluiza.com.br/busca/microondas+electrolux+20l/"
+   ]
+  },
+  {
+   "minuto": 33,
+   "tema": {
+    "pt": "Trabalho, renda e moradia",
+    "en": "Work, income and housing"
+   },
+   "indicador": {
+    "pt": "Aluguel mediano",
+    "en": "Median rent"
+   },
+   "brasil": {
+    "pt": "sem dado atualizado",
+    "en": "no recent data"
+   },
+   "australia": {
+    "pt": "A$ 713 por semana (≈ R$ 5.640 por mês em poder de compra)",
+    "en": "A$ 713 per week"
+   },
+   "vencedor": null,
+   "fonte": "Cotality",
+   "edicao": {
+    "pt": "set/2026",
+    "en": "Sep 2026"
+   },
+   "links": [
+    "https://www.cotality.com/au/insights/articles/rental-growth-loses-momentum-as-vacancy-rates-rise",
+    "https://www.cotality.com/au/insights/articles/housing-affordability-remains-near-record-lows-despite-falling-home-prices",
+    "https://data.worldbank.org/indicator/PA.NUS.PPP?locations=AU-BR"
+   ]
+  },
+  {
+   "minuto": 34,
+   "tema": {
+    "pt": "Educação e ciência",
+    "en": "Education and science"
+   },
+   "indicador": {
+    "pt": "Capital humano",
+    "en": "Human capital"
+   },
+   "brasil": {
+    "pt": "202,9 · 67º",
+    "en": "202.9 · 67th"
+   },
+   "australia": {
+    "pt": "270,0 · 5º",
+    "en": "270.0 · 5th"
+   },
+   "vencedor": "australia",
+   "fonte": "World Bank, Human Capital Index Plus",
+   "edicao": {
+    "pt": "2026 (dados de 2025)",
+    "en": "2026 (2025 data)"
+   },
+   "links": [
+    "https://www.worldbank.org/en/news/press-release/2026/02/12/human-capital-nutrition-learning-skills-deficits-reduce-future-earnings",
+    "https://api.worldbank.org/v2/country/all/indicator/HD_HCIP_OVRL_TO?format=json&per_page=20000"
+   ]
+  },
+  {
+   "minuto": 35,
+   "tema": {
+    "pt": "Educação e ciência",
+    "en": "Education and science"
+   },
+   "indicador": {
+    "pt": "PISA · matemática",
+    "en": "PISA · maths"
+   },
+   "brasil": {
+    "pt": "377",
+    "en": "377"
+   },
+   "australia": {
+    "pt": "478",
+    "en": "478"
+   },
+   "vencedor": "australia",
+   "fonte": "OECD",
+   "edicao": {
+    "pt": "2025",
+    "en": "2025"
+   },
+   "links": [
+    "https://www.acer.org/my/news/article/pisa-2025-australian-students-outperform-oecd-average-in-worlds-largest-learning-assessment",
+    "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt"
+   ]
+  },
+  {
+   "minuto": 37,
+   "tema": {
+    "pt": "Educação e ciência",
+    "en": "Education and science"
+   },
+   "indicador": {
+    "pt": "Melhor universidade",
+    "en": "Best university"
+   },
+   "brasil": {
+    "pt": "USP · 133º",
+    "en": "USP · 133rd"
+   },
+   "australia": {
+    "pt": "UNSW · 19º",
+    "en": "UNSW · 19th"
+   },
+   "vencedor": "australia",
+   "fonte": "QS World University Rankings",
+   "edicao": {
+    "pt": "2027",
+    "en": "2027"
+   },
+   "links": [
+    "https://www.unsw.edu.au/newsroom/news/2026/06/unsw-claims-australias-top-spot-for-the-first-time-in-preeminent-world-university-rankings",
+    "https://www.prnewswire.com/br/comunicados-para-a-imprensa/qs-world-university-rankings-2027-302803709.html"
+   ]
+  },
+  {
+   "minuto": 38,
+   "tema": {
+    "pt": "Educação e ciência",
+    "en": "Education and science"
+   },
+   "indicador": {
+    "pt": "Universidades no top 100 do mundo",
+    "en": "Universities in the world top 100"
+   },
+   "brasil": {
+    "pt": "nenhuma",
+    "en": "none"
+   },
+   "australia": {
+    "pt": "9 universidades",
+    "en": "9 universities"
+   },
+   "vencedor": "australia",
+   "fonte": "QS World University Rankings",
+   "edicao": {
+    "pt": "2027",
+    "en": "2027"
+   },
+   "links": [
+    "https://www.topuniversities.com/world-university-rankings",
+    "https://aapnews.aap.com.au/news/australian-unis-punch-above-their-weight-in-rankings",
+    "https://www.prnewswire.com/br/comunicados-para-a-imprensa/qs-world-university-rankings-2027-302803709.html"
+   ]
+  },
+  {
+   "minuto": 40,
+   "tema": {
+    "pt": "Educação e ciência",
+    "en": "Education and science"
+   },
+   "indicador": {
+    "pt": "Inovação",
+    "en": "Innovation"
+   },
+   "brasil": {
+    "pt": "53º",
+    "en": "53rd"
+   },
+   "australia": {
+    "pt": "20º",
+    "en": "20th"
+   },
+   "vencedor": "australia",
+   "fonte": "WIPO, Global Innovation Index",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.wipo.int/edocs/gii-ranking/2026/au.pdf",
+    "https://www.wipo.int/edocs/gii-ranking/2026/br.pdf"
+   ]
+  },
+  {
+   "minuto": 41,
+   "tema": {
+    "pt": "Educação e ciência",
+    "en": "Education and science"
+   },
+   "indicador": {
+    "pt": "Prêmios Nobel",
+    "en": "Nobel Prizes"
+   },
+   "brasil": {
+    "pt": "1 laureado",
+    "en": "1 laureate"
+   },
+   "australia": {
+    "pt": "15 laureados",
+    "en": "15 laureates"
+   },
+   "vencedor": "australia",
+   "fonte": "Nobel Foundation, by country of affiliation",
+   "edicao": {
+    "pt": "até 2026",
+    "en": "to 2026"
+   },
+   "links": [
+    "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country",
+    "https://www.nobelprize.org/prizes/medicine/1960/medawar/facts/",
+    "https://www.nobelprize.org/prizes/chemistry/2025/summary/"
+   ]
+  },
+  {
+   "minuto": 42,
+   "tema": {
+    "pt": "Saúde, fome e bem-estar",
+    "en": "Health, hunger and wellbeing"
+   },
+   "indicador": {
+    "pt": "Desenvolvimento humano (IDH)",
+    "en": "Human development (HDI)"
+   },
+   "brasil": {
+    "pt": "83º · 0,798",
+    "en": "83rd · 0.798"
+   },
+   "australia": {
+    "pt": "8º · 0,961",
+    "en": "8th · 0.961"
+   },
+   "vencedor": "australia",
+   "fonte": "UNDP",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf"
+   ]
+  },
+  {
+   "minuto": 44,
+   "tema": {
+    "pt": "Saúde, fome e bem-estar",
+    "en": "Health, hunger and wellbeing"
+   },
+   "indicador": {
+    "pt": "Progresso social",
+    "en": "Social progress"
+   },
+   "brasil": {
+    "pt": "72,74 · 51º",
+    "en": "72.74 · 51st"
+   },
+   "australia": {
+    "pt": "87,52 · 13º",
+    "en": "87.52 · 13th"
+   },
+   "vencedor": "australia",
+   "fonte": "Social Progress Imperative, Social Progress Index",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.socialprogress.org/social-progress-index"
+   ]
+  },
+  {
+   "minuto": 45,
+   "tema": {
+    "pt": "Saúde, fome e bem-estar",
+    "en": "Health, hunger and wellbeing"
+   },
+   "indicador": {
+    "pt": "Expectativa de vida",
+    "en": "Life expectancy"
+   },
+   "brasil": {
+    "pt": "76,9 anos",
+    "en": "76.9 years"
+   },
+   "australia": {
+    "pt": "84,2 anos",
+    "en": "84.2 years"
+   },
+   "vencedor": "australia",
+   "fonte": "UNDP · IBGE",
+   "edicao": {
+    "pt": "2025",
+    "en": "2025"
+   },
+   "links": [
+    "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
+    "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48760-tabuasmortalidade2026"
+   ]
+  },
+  {
+   "minuto": 46,
+   "tema": {
+    "pt": "Saúde, fome e bem-estar",
+    "en": "Health, hunger and wellbeing"
+   },
+   "indicador": {
+    "pt": "Mapa da Fome",
+    "en": "Hunger Map"
+   },
+   "brasil": {
+    "pt": "fora do mapa",
+    "en": "off the map"
+   },
+   "australia": {
+    "pt": "fora do mapa",
+    "en": "off the map"
+   },
+   "vencedor": null,
+   "fonte": "FAO, SOFI report",
+   "edicao": {
+    "pt": "2026 (média de 2023 a 2025)",
+    "en": "2026 (2023 to 2025 average)"
+   },
+   "links": [
+    "https://openknowledge.fao.org/handle/20.500.14283/cd8306en",
+    "https://www.gov.br/secretariageral/pt-br/consea/relatorio-sofi-2026/relatorio-sofi-2026-o-estado-da-seguranca-alimentar-e-nutricional-no-mundo"
+   ]
+  },
+  {
+   "minuto": 48,
+   "tema": {
+    "pt": "Saúde, fome e bem-estar",
+    "en": "Health, hunger and wellbeing"
+   },
+   "indicador": {
+    "pt": "Insegurança alimentar",
+    "en": "Food insecurity"
+   },
+   "brasil": {
+    "pt": "9,6% da população",
+    "en": "9.6% of people"
+   },
+   "australia": {
+    "pt": "15,1% da população",
+    "en": "15.1% of people"
+   },
+   "vencedor": "brasil",
+   "fonte": "FAO, SOFI report",
+   "edicao": {
+    "pt": "2026 (média de 2023 a 2025)",
+    "en": "2026 (2023 to 2025 average)"
+   },
+   "links": [
+    "https://www.fao.org/faostat/en/#data/FS",
+    "https://www.globalhungerindex.org/brazil.html",
+    "https://www.globalhungerindex.org/methodology.html"
+   ]
+  },
+  {
+   "minuto": 49,
+   "tema": {
+    "pt": "Saúde, fome e bem-estar",
+    "en": "Health, hunger and wellbeing"
+   },
+   "indicador": {
+    "pt": "Ansiedade",
+    "en": "Anxiety"
+   },
+   "brasil": {
+    "pt": "9,3% da população",
+    "en": "9.3% of people"
+   },
+   "australia": {
+    "pt": "7,0% da população",
+    "en": "7.0% of people"
+   },
+   "vencedor": "australia",
+   "fonte": "WHO, Depression and Other Common Mental Disorders",
+   "edicao": {
+    "pt": "2017 (estimativas de 2015)",
+    "en": "2017 (2015 estimates)"
+   },
+   "links": [
+    "https://www.who.int/publications/i/item/depression-global-health-estimates"
+   ]
+  },
+  {
+   "minuto": 50,
+   "tema": {
+    "pt": "Saúde, fome e bem-estar",
+    "en": "Health, hunger and wellbeing"
+   },
+   "indicador": {
+    "pt": "Depressão",
+    "en": "Depression"
+   },
+   "brasil": {
+    "pt": "5,8% da população",
+    "en": "5.8% of people"
+   },
+   "australia": {
+    "pt": "5,9% da população",
+    "en": "5.9% of people"
+   },
+   "vencedor": "brasil",
+   "fonte": "WHO, Depression and Other Common Mental Disorders",
+   "edicao": {
+    "pt": "2017 (estimativas de 2015)",
+    "en": "2017 (2015 estimates)"
+   },
+   "links": [
+    "https://www.who.int/publications/i/item/depression-global-health-estimates"
+   ]
+  },
+  {
+   "minuto": 52,
+   "tema": {
+    "pt": "Saúde, fome e bem-estar",
+    "en": "Health, hunger and wellbeing"
+   },
+   "indicador": {
+    "pt": "Felicidade",
+    "en": "Happiness"
+   },
+   "brasil": {
+    "pt": "32º",
+    "en": "32nd"
+   },
+   "australia": {
+    "pt": "15º",
+    "en": "15th"
+   },
+   "vencedor": "australia",
+   "fonte": "World Happiness Report",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://data.worldhappiness.report/table"
+   ]
+  },
+  {
+   "minuto": 53,
+   "tema": {
+    "pt": "Desigualdade, racismo e povos originários",
+    "en": "Inequality, racism and First Peoples"
+   },
+   "indicador": {
+    "pt": "Desigualdade de renda (Gini)",
+    "en": "Income inequality (Gini)"
+   },
+   "brasil": {
+    "pt": "0,511",
+    "en": "0.511"
+   },
+   "australia": {
+    "pt": "0,307",
+    "en": "0.307"
+   },
+   "vencedor": "australia",
+   "fonte": "ABS · IBGE",
+   "edicao": {
+    "pt": "2022-23 · 2025",
+    "en": "2022-23 · 2025"
+   },
+   "links": [
+    "https://www.abs.gov.au/statistics/measuring-what-matters/measuring-what-matters-themes-and-indicators/prosperous/income-and-wealth-inequality",
+    "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2012-agencia-de-noticias/noticias/46579-rendimento-medio-da-populacao-brasileira-atinge-r-3-367-em-2025.html"
+   ]
+  },
+  {
+   "minuto": 55,
+   "tema": {
+    "pt": "Desigualdade, racismo e povos originários",
+    "en": "Inequality, racism and First Peoples"
+   },
+   "indicador": {
+    "pt": "Mobilidade social",
+    "en": "Social mobility"
+   },
+   "brasil": {
+    "pt": "52,1 · 60º",
+    "en": "52.1 · 60th"
+   },
+   "australia": {
+    "pt": "75,1 · 16º",
+    "en": "75.1 · 16th"
+   },
+   "vencedor": "australia",
+   "fonte": "World Economic Forum, Global Social Mobility Index",
+   "edicao": {
+    "pt": "2020, única edição",
+    "en": "2020, only edition"
+   },
+   "links": [
+    "https://www3.weforum.org/docs/Global_Social_Mobility_Report.pdf"
+   ]
+  },
+  {
+   "minuto": 56,
+   "tema": {
+    "pt": "Desigualdade, racismo e povos originários",
+    "en": "Inequality, racism and First Peoples"
+   },
+   "indicador": {
+    "pt": "Escravidão moderna",
+    "en": "Modern slavery"
+   },
+   "brasil": {
+    "pt": "5,0 por mil habitantes",
+    "en": "5.0 per thousand people"
+   },
+   "australia": {
+    "pt": "1,6 por mil habitantes",
+    "en": "1.6 per thousand people"
+   },
+   "vencedor": "australia",
+   "fonte": "Walk Free, Global Slavery Index",
+   "edicao": {
+    "pt": "2023 (estimativas de 2021)",
+    "en": "2023 (2021 estimates)"
+   },
+   "links": [
+    "https://www.walkfree.org/global-slavery-index/country-studies/australia/",
+    "https://cdn.walkfree.org/content/uploads/2023/09/28133323/GSI-Snapshot-Brazil.pdf"
+   ]
+  },
+  {
+   "minuto": 57,
+   "tema": {
+    "pt": "Desigualdade, racismo e povos originários",
+    "en": "Inequality, racism and First Peoples"
+   },
+   "indicador": {
+    "pt": "Aceitação de imigrantes",
+    "en": "Acceptance of migrants"
+   },
+   "brasil": {
+    "pt": "6,38 de 9",
+    "en": "6.38 out of 9"
+   },
+   "australia": {
+    "pt": "7,98 de 9",
+    "en": "7.98 out of 9"
+   },
+   "vencedor": "australia",
+   "fonte": "Gallup, Migrant Acceptance Index",
+   "edicao": {
+    "pt": "2016-17",
+    "en": "2016-17"
+   },
+   "links": [
+    "https://news.gallup.com/poll/216377/new-index-shows-least-accepting-countries-migrants.aspx",
+    "https://news.gallup.com/poll/320669/canada-migrants-sixth-place.aspx"
+   ]
+  },
+  {
+   "minuto": 59,
+   "tema": {
+    "pt": "Desigualdade, racismo e povos originários",
+    "en": "Inequality, racism and First Peoples"
+   },
+   "indicador": {
+    "pt": "Rejeição a vizinhos de outra raça",
+    "en": "Not wanting neighbours of another race"
+   },
+   "brasil": {
+    "pt": "1% não querem",
+    "en": "1% would not"
+   },
+   "australia": {
+    "pt": "4% não querem",
+    "en": "4% would not"
+   },
+   "vencedor": "brasil",
+   "fonte": "World Values Survey, wave 7 (King's College London)",
+   "edicao": {
+    "pt": "2018",
+    "en": "2018"
+   },
+   "links": [
+    "https://www.kcl.ac.uk/policy-institute/assets/love-thy-neighbour.pdf"
+   ]
+  },
+  {
+   "minuto": 60,
+   "tema": {
+    "pt": "Desigualdade, racismo e povos originários",
+    "en": "Inequality, racism and First Peoples"
+   },
+   "indicador": {
+    "pt": "Povos originários",
+    "en": "First Peoples"
+   },
+   "brasil": {
+    "pt": "1,69 milhão de indígenas",
+    "en": "1.69 million Indigenous people"
+   },
+   "australia": {
+    "pt": "8,8 anos a menos de vida",
+    "en": "8.8 fewer years of life"
+   },
+   "vencedor": null,
+   "fonte": "Closing the Gap · 2022 Census",
+   "edicao": {
+    "pt": "2020-22 · 2022",
+    "en": "2020-22 · 2022"
+   },
+   "links": [
+    "https://www.pc.gov.au/closing-the-gap-data/dashboard/outcome-area/long-and-healthy-lives/",
+    "https://www.aic.gov.au/publications/sr/sr58",
+    "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/37565-brasil-tem-1-7-milhao-de-indigenas-e-mais-da-metade-deles-vive-na-amazonia-legal"
+   ]
+  },
+  {
+   "minuto": 61,
+   "tema": {
+    "pt": "Segurança, trânsito e mulheres",
+    "en": "Safety, roads and women"
+   },
+   "indicador": {
+    "pt": "Paz e segurança",
+    "en": "Peace and safety"
+   },
+   "brasil": {
+    "pt": "124º",
+    "en": "124th"
+   },
+   "australia": {
+    "pt": "20º",
+    "en": "20th"
+   },
+   "vencedor": "australia",
+   "fonte": "Global Peace Index",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.visionofhumanity.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf"
+   ]
+  },
+  {
+   "minuto": 63,
+   "tema": {
+    "pt": "Segurança, trânsito e mulheres",
+    "en": "Safety, roads and women"
+   },
+   "indicador": {
+    "pt": "Homicídios",
+    "en": "Homicide"
+   },
+   "brasil": {
+    "pt": "20,1 por 100 mil",
+    "en": "20.1 per 100k"
+   },
+   "australia": {
+    "pt": "1,02 por 100 mil",
+    "en": "1.02 per 100k"
+   },
+   "vencedor": "australia",
+   "fonte": "AIC · Atlas of Violence (Ipea and FBSP)",
+   "edicao": {
+    "pt": "2024-25 · 2024",
+    "en": "2024-25 · 2024"
+   },
+   "links": [
+    "https://www.aic.gov.au/publications/sr/sr58",
+    "https://forumseguranca.org.br/wp-content/uploads/2026/05/atlas-violencia-2026-relatorio-completo.pdf",
+    "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf"
+   ]
+  },
+  {
+   "minuto": 64,
+   "tema": {
+    "pt": "Segurança, trânsito e mulheres",
+    "en": "Safety, roads and women"
+   },
+   "indicador": {
+    "pt": "Insegurança, roubos e furtos",
+    "en": "Insecurity, robbery and theft"
+   },
+   "brasil": {
+    "pt": "74/100",
+    "en": "74/100"
+   },
+   "australia": {
+    "pt": "80/100",
+    "en": "80/100"
+   },
+   "vencedor": "australia",
+   "fonte": "Gallup, Law and Order Index (Global Safety Report)",
+   "edicao": {
+    "pt": "2025 (pesquisa de 2024)",
+    "en": "2025 (2024 survey)"
+   },
+   "links": [
+    "https://www.gallup.com/analytics/356996/gallup-global-safety-research-centre.aspx"
+   ]
+  },
+  {
+   "minuto": 65,
+   "tema": {
+    "pt": "Segurança, trânsito e mulheres",
+    "en": "Safety, roads and women"
+   },
+   "indicador": {
+    "pt": "Terrorismo e extremismo violento",
+    "en": "Terrorism and violent extremism"
+   },
+   "brasil": {
+    "pt": "0,909 · 62º",
+    "en": "0.909 · 62nd"
+   },
+   "australia": {
+    "pt": "3,732 · 31º",
+    "en": "3.732 · 31st"
+   },
+   "vencedor": "brasil",
+   "fonte": "Institute for Economics and Peace, Global Terrorism Index",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+    "https://www.nsw.gov.au/nsw-government/bondi-beach-attack"
+   ]
+  },
+  {
+   "minuto": 67,
+   "tema": {
+    "pt": "Segurança, trânsito e mulheres",
+    "en": "Safety, roads and women"
+   },
+   "indicador": {
+    "pt": "Mortes no trânsito",
+    "en": "Road deaths"
+   },
+   "brasil": {
+    "pt": "18,1 por 100 mil",
+    "en": "18.1 per 100k"
+   },
+   "australia": {
+    "pt": "4,7 por 100 mil",
+    "en": "4.7 per 100k"
+   },
+   "vencedor": "australia",
+   "fonte": "BITRE · DATASUS",
+   "edicao": {
+    "pt": "12 meses até nov/2026 · 2025",
+    "en": "12 months to Nov 2026 · 2025"
+   },
+   "links": [
+    "https://datahub.roadsafety.gov.au/sites/default/files/documents/Road%20Deaths%20Australia%20Monthly%20Bulletin%20%E2%80%93%20Nov%202026.pdf",
+    "http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10uf.def"
+   ]
+  },
+  {
+   "minuto": 68,
+   "tema": {
+    "pt": "Segurança, trânsito e mulheres",
+    "en": "Safety, roads and women"
+   },
+   "indicador": {
+    "pt": "Feminicídio",
+    "en": "Femicide"
+   },
+   "brasil": {
+    "pt": "1,4 por 100 mil mulheres",
+    "en": "1.4 per 100k women"
+   },
+   "australia": {
+    "pt": "0,29 por 100 mil mulheres adultas",
+    "en": "0.29 per 100k adult women"
+   },
+   "vencedor": "australia",
+   "fonte": "AIC · Brazilian Public Security Forum",
+   "edicao": {
+    "pt": "2024-25 · 2025",
+    "en": "2024-25 · 2025"
+   },
+   "links": [
+    "https://www.aic.gov.au/publications/sr/sr58",
+    "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf",
+    "https://www.abs.gov.au/statistics/people/crime-and-justice/sexual-violence/2021-22"
+   ]
+  },
+  {
+   "minuto": 70,
+   "tema": {
+    "pt": "Segurança, trânsito e mulheres",
+    "en": "Safety, roads and women"
+   },
+   "indicador": {
+    "pt": "Igualdade de gênero",
+    "en": "Gender equality"
+   },
+   "brasil": {
+    "pt": "72º",
+    "en": "72nd"
+   },
+   "australia": {
+    "pt": "8º",
+    "en": "8th"
+   },
+   "vencedor": "australia",
+   "fonte": "World Economic Forum",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://www.weforum.org/publications/global-gender-gap-report-2026/in-full/benchmarking-gender-gaps-2026/",
+    "https://www.pm.gov.au/media/australia-ranked-8th-global-gender-equality-rankings"
+   ]
+  },
+  {
+   "minuto": 71,
+   "tema": {
+    "pt": "Animais",
+    "en": "Animals"
+   },
+   "indicador": {
+    "pt": "Animais mortos para consumo, por habitante",
+    "en": "Animals killed for food, per person"
+   },
+   "brasil": {
+    "pt": "≈ 30,7 por pessoa por ano",
+    "en": "≈ 30.7 per person a year"
+   },
+   "australia": {
+    "pt": "≈ 27,1 por pessoa por ano",
+    "en": "≈ 27.1 per person a year"
+   },
+   "vencedor": "australia",
+   "fonte": "FAO via Our World in Data · IBGE quarterly slaughter survey",
+   "edicao": {
+    "pt": "2024",
+    "en": "2024"
+   },
+   "links": [
+    "https://ourworldindata.org/grapher/animals-slaughtered-for-meat",
+    "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/42898-2024-registra-recorde-no-abate-de-bovinos-frangos-e-suinos.html"
+   ]
+  },
+  {
+   "minuto": 72,
+   "tema": {
+    "pt": "Animais",
+    "en": "Animals"
+   },
+   "indicador": {
+    "pt": "Carne bovina por pessoa",
+    "en": "Beef per person"
+   },
+   "brasil": {
+    "pt": "22,9 kg por ano",
+    "en": "22.9 kg a year"
+   },
+   "australia": {
+    "pt": "13,4 kg por ano",
+    "en": "13.4 kg a year"
+   },
+   "vencedor": "australia",
+   "fonte": "OECD and FAO, Agricultural Outlook 2026-2035",
+   "edicao": {
+    "pt": "2024",
+    "en": "2024"
+   },
+   "links": [
+    "https://data-explorer.oecd.org/"
+   ]
+  },
+  {
+   "minuto": 74,
+   "tema": {
+    "pt": "Animais",
+    "en": "Animals"
+   },
+   "indicador": {
+    "pt": "Crueldade com animais de criação",
+    "en": "Cruelty to farmed animals"
+   },
+   "brasil": {
+    "pt": "43º de 50 · nota F",
+    "en": "43rd of 50 · grade F"
+   },
+   "australia": {
+    "pt": "49º de 50 · nota G",
+    "en": "49th of 50 · grade G"
+   },
+   "vencedor": "brasil",
+   "fonte": "Voiceless Animal Cruelty Index (VACI)",
+   "edicao": {
+    "pt": "2020",
+    "en": "2020"
+   },
+   "links": [
+    "https://vaci.voiceless.org.au/countries/australia/",
+    "https://vaci.voiceless.org.au/countries/brazil/",
+    "https://vaci.voiceless.org.au/"
+   ]
+  },
+  {
+   "minuto": 75,
+   "tema": {
+    "pt": "Animais",
+    "en": "Animals"
+   },
+   "indicador": {
+    "pt": "Proteção legal dos animais de criação",
+    "en": "Legal protection of farmed animals"
+   },
+   "brasil": {
+    "pt": "22º de 50",
+    "en": "22nd of 50"
+   },
+   "australia": {
+    "pt": "34º de 50",
+    "en": "34th of 50"
+   },
+   "vencedor": "brasil",
+   "fonte": "Voiceless Animal Cruelty Index (VACI), Sanctioning Cruelty",
+   "edicao": {
+    "pt": "2020",
+    "en": "2020"
+   },
+   "links": [
+    "https://vaci.voiceless.org.au/countries/australia/",
+    "https://vaci.voiceless.org.au/countries/brazil/"
+   ]
+  },
+  {
+   "minuto": 76,
+   "tema": {
+    "pt": "Animais",
+    "en": "Animals"
+   },
+   "indicador": {
+    "pt": "Proteção animal na lei",
+    "en": "Animal protection in law"
+   },
+   "brasil": {
+    "pt": "nota D",
+    "en": "grade D"
+   },
+   "australia": {
+    "pt": "nota D",
+    "en": "grade D"
+   },
+   "vencedor": null,
+   "fonte": "World Animal Protection, Animal Protection Index",
+   "edicao": {
+    "pt": "2020",
+    "en": "2020"
+   },
+   "links": [
+    "https://api.worldanimalprotection.org/country/australia",
+    "https://api.worldanimalprotection.org/country/brazil"
+   ]
+  },
+  {
+   "minuto": 78,
+   "tema": {
+    "pt": "Meio ambiente",
+    "en": "Environment"
+   },
+   "indicador": {
+    "pt": "Desempenho ambiental",
+    "en": "Environmental performance"
+   },
+   "brasil": {
+    "pt": "48,27 · 50º",
+    "en": "48.27 · 50th"
+   },
+   "australia": {
+    "pt": "59,40 · 25º",
+    "en": "59.40 · 25th"
+   },
+   "vencedor": "australia",
+   "fonte": "Yale and Columbia, Environmental Performance Index",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://epi.yale.edu/2026/downloads"
+   ]
+  },
+  {
+   "minuto": 79,
+   "tema": {
+    "pt": "Meio ambiente",
+    "en": "Environment"
+   },
+   "indicador": {
+    "pt": "Poluição do ar",
+    "en": "Air pollution"
+   },
+   "brasil": {
+    "pt": "13,4 µg/m³",
+    "en": "13.4 µg/m³"
+   },
+   "australia": {
+    "pt": "6,4 µg/m³",
+    "en": "6.4 µg/m³"
+   },
+   "vencedor": "australia",
+   "fonte": "World Bank, mean PM2.5 exposure",
+   "edicao": {
+    "pt": "2023",
+    "en": "2023"
+   },
+   "links": [
+    "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=AU-BR"
+   ]
+  },
+  {
+   "minuto": 80,
+   "tema": {
+    "pt": "Meio ambiente",
+    "en": "Environment"
+   },
+   "indicador": {
+    "pt": "Emissões de CO₂ por pessoa",
+    "en": "CO₂ emissions per person"
+   },
+   "brasil": {
+    "pt": "2,3 toneladas",
+    "en": "2.3 tonnes"
+   },
+   "australia": {
+    "pt": "14,1 toneladas",
+    "en": "14.1 tonnes"
+   },
+   "vencedor": "brasil",
+   "fonte": "World Bank",
+   "edicao": {
+    "pt": "2024",
+    "en": "2024"
+   },
+   "links": [
+    "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AU-BR"
+   ]
+  },
+  {
+   "minuto": 82,
+   "tema": {
+    "pt": "Meio ambiente",
+    "en": "Environment"
+   },
+   "indicador": {
+    "pt": "Política climática",
+    "en": "Climate policy"
+   },
+   "brasil": {
+    "pt": "21º · médio",
+    "en": "21st · medium"
+   },
+   "australia": {
+    "pt": "54º · muito baixo",
+    "en": "54th · very low"
+   },
+   "vencedor": "brasil",
+   "fonte": "Germanwatch, NewClimate and CAN, Climate Change Performance Index",
+   "edicao": {
+    "pt": "2027 (publicado em novembro de 2026)",
+    "en": "2027 (published November 2026)"
+   },
+   "links": [
+    "https://ccpi.org/ranking/",
+    "https://ccpi.org/country/aus/",
+    "https://ccpi.org/country/bra/"
+   ]
+  },
+  {
+   "minuto": 83,
+   "tema": {
+    "pt": "Meio ambiente",
+    "en": "Environment"
+   },
+   "indicador": {
+    "pt": "Preparo para a mudança climática",
+    "en": "Climate readiness"
+   },
+   "brasil": {
+    "pt": "50,7 · 72º",
+    "en": "50.7 · 72nd"
+   },
+   "australia": {
+    "pt": "67,9 · 10º",
+    "en": "67.9 · 10th"
+   },
+   "vencedor": "australia",
+   "fonte": "University of Notre Dame, ND-GAIN",
+   "edicao": {
+    "pt": "2026 (dados de 2024)",
+    "en": "2026 (2024 data)"
+   },
+   "links": [
+    "https://gain.nd.edu/our-work/country-index/download-data/"
+   ]
+  },
+  {
+   "minuto": 85,
+   "tema": {
+    "pt": "Meio ambiente",
+    "en": "Environment"
+   },
+   "indicador": {
+    "pt": "Consumo de água por pessoa",
+    "en": "Water use per person"
+   },
+   "brasil": {
+    "pt": "≈ 330 m³ por ano",
+    "en": "≈ 330 m³ a year"
+   },
+   "australia": {
+    "pt": "≈ 450 m³ por ano",
+    "en": "≈ 450 m³ a year"
+   },
+   "vencedor": "brasil",
+   "fonte": "World Bank (FAO Aquastat)",
+   "edicao": {
+    "pt": "2022",
+    "en": "2022"
+   },
+   "links": [
+    "https://data.worldbank.org/indicator/ER.H2O.FWTL.K3?locations=AU-BR"
+   ]
+  },
+  {
+   "minuto": 86,
+   "tema": {
+    "pt": "Meio ambiente",
+    "en": "Environment"
+   },
+   "indicador": {
+    "pt": "Natureza protegida",
+    "en": "Protected nature"
+   },
+   "brasil": {
+    "pt": "30,6% do território",
+    "en": "30.6% of the land"
+   },
+   "australia": {
+    "pt": "22% do território",
+    "en": "22% of the land"
+   },
+   "vencedor": "brasil",
+   "fonte": "World Bank · Protected Planet (UNEP-WCMC and IUCN)",
+   "edicao": {
+    "pt": "2025",
+    "en": "2025"
+   },
+   "links": [
+    "https://data.worldbank.org/indicator/ER.LND.PTLD.ZS?locations=AU-BR",
+    "https://www.protectedplanet.net/country/AUS",
+    "https://www.protectedplanet.net/country/BRA",
+    "https://dados.mma.gov.br/dataset/unidadesdeconservacao"
+   ]
+  },
+  {
+   "minuto": 87,
+   "tema": {
+    "pt": "Meio ambiente",
+    "en": "Environment"
+   },
+   "indicador": {
+    "pt": "Desenvolvimento sustentável (ODS)",
+    "en": "Sustainable development (SDGs)"
+   },
+   "brasil": {
+    "pt": "74,21 · 53º",
+    "en": "74.21 · 53rd"
+   },
+   "australia": {
+    "pt": "79,02 · 29º",
+    "en": "79.02 · 29th"
+   },
+   "vencedor": "australia",
+   "fonte": "UN SDSN, Sustainable Development Report",
+   "edicao": {
+    "pt": "2026",
+    "en": "2026"
+   },
+   "links": [
+    "https://dashboards.sdgindex.org/rankings"
+   ]
+  },
+  {
+   "minuto": 89,
+   "tema": {
+    "pt": "Esporte",
+    "en": "Sport"
+   },
+   "indicador": {
+    "pt": "Medalhas olímpicas (Paris 2024)",
+    "en": "Olympic medals (Paris 2024)"
+   },
+   "brasil": {
+    "pt": "20 medalhas · 20º",
+    "en": "20 medals · 20th"
+   },
+   "australia": {
+    "pt": "53 medalhas · 4º",
+    "en": "53 medals · 4th"
+   },
+   "vencedor": "australia",
+   "fonte": "Paris 2024 final medal table",
+   "edicao": {
+    "pt": "2024",
+    "en": "2024"
+   },
+   "links": [
+    "https://www.olympics.com/en/olympic-games/paris-2024/medals",
+    "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release",
+    "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026"
+   ]
+  },
+  {
+   "minuto": 90,
+   "tema": {
+    "pt": "Esporte",
+    "en": "Sport"
+   },
+   "indicador": {
+    "pt": "Futebol",
+    "en": "Football"
+   },
+   "brasil": {
+    "pt": "6º · 1.800,91 pontos",
+    "en": "6th · 1,800.91 points"
+   },
+   "australia": {
+    "pt": "27º · 1.576,90 pontos",
+    "en": "27th · 1,576.90 points"
+   },
+   "vencedor": "brasil",
+   "fonte": "FIFA/Coca-Cola Men's World Ranking",
+   "edicao": {
+    "pt": "atualização de 25 de novembro de 2026",
+    "en": "25 November 2026 update"
+   },
+   "links": [
+    "https://inside.fifa.com/fifa-rankings/world-ranking/men",
+    "https://inside.fifa.com/en/fifa-rankings/world-ranking/AUS?gender=men",
+    "https://en.wikipedia.org/wiki/FIFA_World_Player_of_the_Year",
+    "https://en.wikipedia.org/wiki/The_Best_FIFA_Men%27s_Player",
+    "https://socceroos.com.au/news/socceroos-discover-latest-fifa-ranking-following-world-cup",
+    "https://www.opovo.com.br/esportes/futebol/2026/09/25/brasil-fica-no-1-a-1-com-a-australia-no-1-jogo-pos-copa-do-mundo.html"
+   ]
+  }
+ ]
+}

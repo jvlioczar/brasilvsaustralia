@@ -1,0 +1,100 @@
+{
+ "pt": {
+  "h": "Resumo da partida",
+  "lead": "Foi um passeio. Os Socceroos dominaram do apito inicial ao final e marcaram em quase todos os setores do campo: instituições, salário, poder de compra, escola, saúde e segurança. O Canarinho balançou a rede {b} vezes, {seg} delas no segundo tempo e {env} no meio ambiente e no trato com os animais. E o último gol do jogo foi dele, no futebol, onde o Brasil tem cinco Copas do Mundo e está 21 posições à frente no ranking da FIFA.",
+  "p": "Os dois times têm uma história de origem parecida. O Brasil foi colônia de Portugal a partir de 1500. A Austrália começou como colônia britânica em 1788, quase três séculos depois. Nos dois casos, a colonização foi feita sobre terras de povos originários, que até hoje vivem pior que o resto da população. Mesmo começando mais tarde e com 7,6 vezes menos gente, a Austrália chegou a 2026 muito à frente em quase tudo que mede qualidade de vida. A diferença aparece no bolso: o salário mínimo australiano compra cerca de 4,9 vezes mais que o brasileiro, na mesma jornada e já descontada a diferença de preços entre os dois países.",
+  "chave": [
+   {
+    "n": "20×",
+    "t": "menos homicídios por habitante na Austrália"
+   },
+   {
+    "n": "6×",
+    "t": "mais renda por pessoa (PIB per capita)"
+   },
+   {
+    "n": "4,9×",
+    "t": "mais poder de compra no salário mínimo, na mesma jornada"
+   },
+   {
+    "n": "3,1×",
+    "t": "mais poder de compra por pessoa, já descontado o custo de vida"
+   },
+   {
+    "n": "5,3×",
+    "t": "menos tempo de trabalho no salário mínimo para pagar a mesma cesta de mercado"
+   },
+   {
+    "n": "9 × 0",
+    "t": "universidades no top 100 do mundo"
+   },
+   {
+    "n": "20×",
+    "t": "mais medalhas olímpicas por habitante"
+   },
+   {
+    "n": "115×",
+    "t": "mais prêmios Nobel por habitante"
+   },
+   {
+    "n": "7,3",
+    "t": "anos a mais de expectativa de vida"
+   },
+   {
+    "n": "6×",
+    "t": "mais CO₂ por pessoa na Austrália, o maior gol do Canarinho"
+   }
+  ],
+  "naoh": "O que o placar não diz",
+  "nao": "Um gol em segurança, que mede vidas, pesa mais do que um gol em inflação, decidido por menos de um décimo, e o placar conta os dois igual. Também ficam de fora coisas que nenhum índice mede bem, como calor humano, cultura ou a sensação de estar em casa. E a Austrália tem seus próprios problemas: aluguel caro, a pior nota de crueldade com animais de criação do ranking e uma distância de quase nove anos na expectativa de vida dos povos aborígenes. Os números mostram onde cada país está, não quem é melhor como povo."
+ },
+ "en": {
+  "h": "Match report",
+  "lead": "It was a stroll. The Socceroos dominated from kick off to full time and scored in almost every part of the pitch: institutions, wages, purchasing power, school, health and safety. The Canarinho found the net {b} times, {seg} of them in the second half and {env} on the environment and the treatment of animals. And the last goal of the match was theirs, in football, where Brazil has five World Cups and sits 21 places higher in the FIFA ranking.",
+  "p": "Both teams share a similar origin story. Brazil was a Portuguese colony from 1500. Australia began as a British colony in 1788, almost three centuries later. In both cases colonisation took place on the lands of First Peoples, who still live worse off than the rest of the population today. Even starting later and with 7.6 times fewer people, Australia reached 2026 far ahead on almost everything that measures quality of life. The gap shows up in people's pockets: the Australian minimum wage buys about 4.9 times more than the Brazilian one, on the same working week and after adjusting for price differences between the two countries.",
+  "chave": [
+   {
+    "n": "20×",
+    "t": "fewer homicides per person in Australia"
+   },
+   {
+    "n": "6×",
+    "t": "more income per person (GDP per capita)"
+   },
+   {
+    "n": "4.9×",
+    "t": "more purchasing power on the minimum wage, same working week"
+   },
+   {
+    "n": "3.1×",
+    "t": "more purchasing power per person, after cost of living"
+   },
+   {
+    "n": "5.3×",
+    "t": "less minimum wage work time to pay for the same grocery basket"
+   },
+   {
+    "n": "9 × 0",
+    "t": "universities in the world top 100"
+   },
+   {
+    "n": "20×",
+    "t": "more Olympic medals per person"
+   },
+   {
+    "n": "115×",
+    "t": "more Nobel Prizes per person"
+   },
+   {
+    "n": "7.3",
+    "t": "more years of life expectancy"
+   },
+   {
+    "n": "6×",
+    "t": "more CO₂ per person in Australia, the Canarinho's biggest goal"
+   }
+  ],
+  "naoh": "What the score does not say",
+  "nao": "A goal in safety, which measures lives, weighs more than a goal in inflation, decided by less than a tenth of a point, and the score counts them the same. Things no index measures well, like warmth, culture or the feeling of being at home, are left out too. And Australia has its own problems: expensive rent, the worst grade for cruelty to farmed animals in the ranking and a gap of almost nine years in life expectancy for Aboriginal people. The numbers show where each country stands, not who is better as a people."
+ }
+}

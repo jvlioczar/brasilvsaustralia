@@ -1,0 +1,58 @@
+# Brazil vs Australia
+
+> Brasil e Austrália comparados como uma partida de futebol: cada indicador oficial é um lance, e quem se sai melhor marca o gol. Placar final: Brasil (Canarinho) 13 × 43 Austrália (Socceroos), em 66 lances. Brazil and Australia compared as a football match: every official indicator is a play, and whoever does better scores. Final score: Brazil 13, Australia 43.
+
+Atualizado em dezembro de 2026. Feito pela BiblioVerse (https://biblioverse.org/). Só valem gol comparações proporcionais (taxas, valores por pessoa, notas e posições em rankings); totais aparecem só como contexto.
+
+## Páginas / Pages
+
+- [Brazil vs Australia, em português](https://brazilvsaustralia.biblioverse.org/): a partida completa, lance a lance, com fontes.
+- [Brazil vs Australia, in English](https://brazilvsaustralia.biblioverse.org/en/): the full match, play by play, with sources.
+- [Todos os lances em texto / Every play as text](https://brazilvsaustralia.biblioverse.org/llms-full.txt)
+- [Dados em JSON / Data as JSON](https://brazilvsaustralia.biblioverse.org/dados.json)
+
+## Perguntas frequentes
+
+**Qual país é melhor, Brasil ou Austrália?**
+Nos 66 indicadores oficiais comparados aqui, a Austrália se sai melhor em 43 e o Brasil em 13. Nos outros 10, ninguém marca. A vantagem australiana é maior em segurança, renda, educação e instituições. O Brasil vence em parte do meio ambiente e do trato com os animais, e no futebol. Os números mostram onde cada país está, não quem é melhor como povo.
+
+**Brasil x Austrália: quem ganha?**
+A Austrália, de goleada: Canarinho 13 × 43 Socceroos. Cada indicador é um lance, e o país com o melhor resultado marca o gol. Só valem comparações proporcionais, como taxas, valores por pessoa e posições em rankings.
+
+**Em que o Brasil é melhor que a Austrália?**
+O Brasil marca 13 gols, um em cada um destes lances: inflação em 12 meses, empreendedorismo inicial, insegurança alimentar, depressão, rejeição a vizinhos de outra raça, terrorismo e extremismo violento, crueldade com animais de criação, proteção legal dos animais de criação, emissões de CO₂ por pessoa, política climática, consumo de água por pessoa, natureza protegida e futebol.
+
+**É melhor morar no Brasil ou na Austrália?**
+Nos números, a vida material é mais fácil na Austrália: o salário mínimo compra cerca de 4,9 vezes mais, na mesma jornada, e a taxa de homicídios é cerca de 20 vezes menor (1,02 por 100 mil contra 20,1 por 100 mil). Mas morar lá custa caro: quem aluga compromete 33,7% da renda. E nenhum índice mede família, idioma, clima ou a sensação de estar em casa.
+
+**Qual é maior, o Brasil ou a Austrália?**
+O Brasil. Tem 214,2 milhões de habitantes, cerca de 7,6 vezes a população australiana (28,0 milhões), e 8,51 milhões de km², um pouco mais que os 7,69 milhões da Austrália. A economia brasileira também é maior no total (US$ 2,65 tri contra US$ 2,11 tri), mas por pessoa a australiana produz cerca de seis vezes mais.
+
+**Quem é melhor no futebol, Brasil ou Austrália?**
+O Brasil. Tem cinco Copas do Mundo, está em 6º no ranking da FIFA, contra 27º da Austrália, e venceu o único jogo entre os dois em Copas, 2 a 0 em 2006. É o último gol da partida.
+
+**De onde vêm os números?**
+De órgãos oficiais e índices internacionais, como FMI, Banco Mundial, ONU, OCDE, FAO, IBGE e o escritório de estatística australiano (ABS). Cada lance traz a fonte, a edição e links para conferir. Números atualizados em dezembro de 2026.
+
+## Questions people ask
+
+**Which country is better, Brazil or Australia?**
+Across the 66 official indicators compared here, Australia does better in 43 and Brazil in 13. In the other 10, nobody scores. Australia's lead is biggest in safety, income, education and institutions. Brazil wins on parts of the environment and the treatment of animals, and in football. The numbers show where each country stands, not who is better as a people.
+
+**Brazil vs Australia: who wins?**
+Australia, by a thrashing: Canarinho 13–43 Socceroos. Every indicator is a play, and the country with the better result scores the goal. Only proportional comparisons count, such as rates, per person values and ranking positions.
+
+**What is Brazil better at than Australia?**
+Brazil scores 13 goals, one in each of these plays: 12 month inflation, early stage entrepreneurship, food insecurity, depression, not wanting neighbours of another race, terrorism and violent extremism, cruelty to farmed animals, legal protection of farmed animals, CO₂ emissions per person, climate policy, water use per person, protected nature and football.
+
+**Is it better to live in Brazil or Australia?**
+On the numbers, material life is easier in Australia: the minimum wage buys about 4.9 times more for the same hours, and the homicide rate is about 20 times lower (1.02 per 100k against 20.1 per 100k). But living there is expensive: renters spend 33.7% of their income on rent. And no index measures family, language, weather or feeling at home.
+
+**Which is bigger, Brazil or Australia?**
+Brazil. It has 214.2 million people, about 7.6 times Australia's population (28.0 million), and 8.51 million km², slightly more than Australia's 7.69 million. Brazil's economy is also bigger in total (US$ 2.65 tn against US$ 2.11 tn), but per person Australia produces about six times more.
+
+**Who is better at football, Brazil or Australia?**
+Brazil. It has five World Cups, sits 6th in the FIFA ranking against Australia's 27th, and won the only World Cup match between the two, 2–0 in 2006. It is the last goal of the match.
+
+**Where do the numbers come from?**
+From official bodies and international indices such as the IMF, the World Bank, the UN, the OECD, the FAO, Brazil's IBGE and the Australian Bureau of Statistics. Every play gives its source, edition and links to check it. Numbers updated in December 2026.

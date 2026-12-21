@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brazilvsaustralia.biblioverse.org/sitemap.xml

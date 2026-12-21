@@ -1,0 +1,2889 @@
+[
+ {
+  "id": "instituicoes",
+  "pt": {
+   "nome": "Democracia e direitos",
+   "abre": "Como funcionam as instituições, quanto as pessoas são livres e quanto se confia no poder público."
+  },
+  "en": {
+   "nome": "Democracy and rights"
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Democracia",
+     "fonte": "EIU Democracy Index",
+     "ed": "2025",
+     "lider": "Noruega, nota 9,81",
+     "au": "13º · nota 8,85",
+     "br": "50º · nota 6,76",
+     "nota": "A Austrália é classificada como democracia plena e divide a nota 8,85 com o Japão. O Brasil, como democracia falha."
+    },
+    "en": {
+     "nome": "Democracy",
+     "fonte": "EIU Democracy Index",
+     "ed": "2025",
+     "lider": "Norway, score 9.81",
+     "au": "13th · score 8.85",
+     "br": "50th · score 6.76",
+     "nota": "Australia is classed as a full democracy and shares its 8.85 score with Japan. Brazil, as a flawed democracy."
+    },
+    "rank": {
+     "au": 13,
+     "br": 50,
+     "total": 167
+    },
+    "links": [
+     {
+      "u": "https://www.eiu.com/n/campaigns/democracy-index-2025/",
+      "pt": "EIU Democracy Index 2025",
+      "en": "EIU Democracy Index 2025"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Estado de direito",
+     "fonte": "World Justice Project, Rule of Law Index",
+     "ed": "2026",
+     "lider": "Dinamarca, 0,90",
+     "au": "0,80 · 12º",
+     "br": "0,51 · 76º",
+     "nota": "Mede, de 0 a 1, se a lei vale para todos: limites ao poder do governo, ausência de corrupção, direitos fundamentais, ordem e segurança, e justiça civil e criminal, em 143 países. O Brasil ganha num ponto: o acesso das pessoas à justiça civil a um custo que elas possam pagar (0,68 contra 0,55). A maior distância está na imparcialidade da justiça criminal: 0,55 na Austrália e 0,11 no Brasil. As posições foram calculadas a partir da planilha oficial do WJP."
+    },
+    "en": {
+     "nome": "Rule of law",
+     "fonte": "World Justice Project, Rule of Law Index",
+     "ed": "2026",
+     "lider": "Denmark, 0.90",
+     "au": "0.80 · 12th",
+     "br": "0.51 · 76th",
+     "nota": "Measures, from 0 to 1, whether the law applies to everyone: limits on government power, absence of corruption, fundamental rights, order and security, and civil and criminal justice, in 143 countries. Brazil wins on one point: people's access to civil justice at a cost they can afford (0.68 against 0.55). The biggest gap is the impartiality of criminal justice: 0.55 in Australia and 0.11 in Brazil. Positions were calculated from WJP's official data file."
+    },
+    "rank": {
+     "au": 12,
+     "br": 76,
+     "total": 143
+    },
+    "links": [
+     {
+      "u": "https://worldjusticeproject.org/rule-of-law-index/",
+      "pt": "WJP 2026",
+      "en": "WJP 2026"
+     },
+     {
+      "u": "https://worldjusticeproject.org/rule-of-law-index/data/2026.csv",
+      "pt": "planilha 2026",
+      "en": "2026 data file"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Percepção de corrupção",
+     "fonte": "Transparency International",
+     "ed": "2025",
+     "lider": "Dinamarca, 89/100",
+     "au": "76/100 · 12º",
+     "br": "35/100 · 107º",
+     "nota": "Quanto maior a nota, menos corrupção se percebe no setor público. O Brasil repetiu a segunda pior nota da sua série histórica."
+    },
+    "en": {
+     "nome": "Perceived corruption",
+     "fonte": "Transparency International",
+     "ed": "2025",
+     "lider": "Denmark, 89/100",
+     "au": "76/100 · 12th",
+     "br": "35/100 · 107th",
+     "nota": "The higher the score, the less corruption people perceive in the public sector. Brazil repeated the second worst score in its history."
+    },
+    "rank": {
+     "au": 12,
+     "br": 107,
+     "total": 182
+    },
+    "links": [
+     {
+      "u": "https://www.transparency.org/en/countries/australia",
+      "pt": "Austrália",
+      "en": "Australia"
+     },
+     {
+      "u": "https://www.transparency.org/en/countries/brazil",
+      "pt": "Brasil",
+      "en": "Brazil"
+     },
+     {
+      "u": "https://www.transparency.org/en/cpi/2025",
+      "pt": "ranking completo",
+      "en": "full ranking"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Direitos humanos e liberdades",
+     "fonte": "Freedom House",
+     "ed": "2026",
+     "lider": "Finlândia, 100/100",
+     "au": "94/100",
+     "br": "73/100",
+     "nota": "A Austrália perdeu um ponto depois do ataque terrorista em Sydney. O Brasil tem 30/40 em direitos políticos e 43/60 em liberdades civis."
+    },
+    "en": {
+     "nome": "Human rights and freedoms",
+     "fonte": "Freedom House",
+     "ed": "2026",
+     "lider": "Finland, 100/100",
+     "au": "94/100",
+     "br": "73/100",
+     "nota": "Australia lost one point after the terrorist attack in Sydney. Brazil scores 30/40 on political rights and 43/60 on civil liberties."
+    },
+    "num": {
+     "au": 94,
+     "br": 73,
+     "ld": 100,
+     "better": "high"
+    },
+    "links": [
+     {
+      "u": "https://freedomhouse.org/country/australia/freedom-world/2026",
+      "pt": "Austrália",
+      "en": "Australia"
+     },
+     {
+      "u": "https://freedomhouse.org/country/brazil/freedom-world/2026",
+      "pt": "Brasil",
+      "en": "Brazil"
+     },
+     {
+      "u": "https://freedomhouse.org/country/finland/freedom-world/2026",
+      "pt": "Finlândia",
+      "en": "Finland"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Liberdade de imprensa",
+     "fonte": "Repórteres Sem Fronteiras",
+     "ed": "2026",
+     "lider": "Noruega",
+     "au": "33º",
+     "br": "52º",
+     "nota": "O Brasil subiu 58 posições desde 2022 e passou os Estados Unidos, que estão em 64º. A Austrália caiu quatro posições este ano."
+    },
+    "en": {
+     "nome": "Press freedom",
+     "fonte": "Reporters Without Borders",
+     "ed": "2026",
+     "lider": "Norway",
+     "au": "33rd",
+     "br": "52nd",
+     "nota": "Brazil has climbed 58 places since 2022 and passed the United States, now 64th. Australia fell four places this year."
+    },
+    "rank": {
+     "au": 33,
+     "br": 52,
+     "total": 180
+    },
+    "links": [
+     {
+      "u": "https://www.uts.edu.au/news/2026/05/press-here-for-freedom",
+      "pt": "Austrália",
+      "en": "Australia"
+     },
+     {
+      "u": "https://rsf.org/en/country/brazil",
+      "pt": "Brasil",
+      "en": "Brazil"
+     },
+     {
+      "u": "https://rsf.org/en/index",
+      "pt": "ranking completo",
+      "en": "full ranking"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Liberdade religiosa",
+     "fonte": "Pew Research Center",
+     "ed": "2022",
+     "lider": "maior restrição: China, 9,1",
+     "au": "1,8 de restrição",
+     "br": "2,4 de restrição",
+     "nota": "O índice de restrições do governo vai de 0 a 10: quanto menor, mais liberdade religiosa a lei e o Estado garantem. O Pew também mede a hostilidade da sociedade contra grupos religiosos, e aí a diferença é maior: 1,3 na Austrália e 3,7 no Brasil. As barras mostram as restrições do governo, com a China como referência de pior caso."
+    },
+    "en": {
+     "nome": "Religious freedom",
+     "fonte": "Pew Research Center",
+     "ed": "2022",
+     "lider": "most restrictive: China, 9.1",
+     "au": "1.8 restriction",
+     "br": "2.4 restriction",
+     "nota": "The government restrictions index runs from 0 to 10: the lower, the more religious freedom the law and the state guarantee. Pew also measures social hostility towards religious groups, and there the gap is bigger: 1.3 in Australia and 3.7 in Brazil."
+    },
+    "num": {
+     "au": 1.8,
+     "br": 2.4,
+     "ld": 9.1,
+     "better": "low"
+    },
+    "links": [
+     {
+      "pt": "Pew, tabela de países",
+      "en": "Pew, country table",
+      "u": "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/12/PR_2024.12.18_restrictions-on-religion-2022_appendix-c.pdf"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Liberdade individual",
+     "fonte": "Cato Institute e Fraser Institute, Human Freedom Index",
+     "ed": "2025 (dados de 2023)",
+     "lider": "Suíça",
+     "au": "10º",
+     "br": "66º",
+     "nota": "Mede liberdades pessoais (expressão, religião, associação, relações, segurança jurídica) e econômicas (propriedade, comércio, regulação, moeda) em 165 países."
+    },
+    "en": {
+     "nome": "Personal freedom",
+     "fonte": "Cato Institute and Fraser Institute, Human Freedom Index",
+     "ed": "2025 (2023 data)",
+     "lider": "Switzerland",
+     "au": "10th",
+     "br": "66th",
+     "nota": "Measures personal freedoms (expression, religion, association, relationships, rule of law) and economic freedoms (property, trade, regulation, money) in 165 countries."
+    },
+    "rank": {
+     "au": 10,
+     "br": 66,
+     "total": 165
+    },
+    "links": [
+     {
+      "pt": "Human Freedom Index 2025",
+      "en": "Human Freedom Index 2025",
+      "u": "https://www.cato.org/human-freedom-index/2025"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Direitos LGBTQIA+ na lei",
+     "fonte": "Equaldex, índice legal",
+     "ed": "2026",
+     "lider": "sem ranking publicado na fonte",
+     "au": "95/100",
+     "br": "92/100",
+     "nota": "O índice legal mede o que a lei garante: casamento, proteção contra discriminação, adoção e outros direitos. Os dois países têm leis fortes. A diferença maior está na opinião pública: 61/100 na Austrália e 56/100 no Brasil. É o único índice internacional que mede leis de proteção a uma minoria nos dois países do mesmo jeito."
+    },
+    "en": {
+     "nome": "LGBTQIA+ rights in law",
+     "fonte": "Equaldex, legal index",
+     "ed": "2026",
+     "lider": "no ranking published by the source",
+     "au": "95/100",
+     "br": "92/100",
+     "nota": "The legal index measures what the law guarantees: marriage, protection from discrimination, adoption and other rights. Both countries have strong laws. The bigger gap is public opinion: 61/100 in Australia and 56/100 in Brazil. It is the only international index that measures minority protection laws the same way in both countries."
+    },
+    "num": {
+     "au": 95,
+     "br": 92,
+     "better": "high"
+    },
+    "links": [
+     {
+      "pt": "Austrália",
+      "en": "Australia",
+      "u": "https://www.equaldex.com/equality-index/australia"
+     },
+     {
+      "pt": "Brasil",
+      "en": "Brazil",
+      "u": "https://www.equaldex.com/equality-index/brazil"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Direitos das pessoas com deficiência",
+     "fonte": "G3ict, DARE Index (acessibilidade digital)",
+     "ed": "2020",
+     "lider": "Catar, 89/100",
+     "au": "80/100 · 2º",
+     "br": "72/100 · 8º",
+     "nota": "É o único índice internacional que compara os dois países nesse tema. Ele mede o compromisso legal, a capacidade de implementar e os resultados em acessibilidade digital para pessoas com deficiência, em 137 países. Não mede outras áreas, como emprego, educação ou acessibilidade física. Os dois ficaram entre os dez melhores do mundo."
+    },
+    "en": {
+     "nome": "Rights of people with disability",
+     "fonte": "G3ict, DARE Index (digital accessibility)",
+     "ed": "2020",
+     "lider": "Qatar, 89/100",
+     "au": "80/100 · 2nd",
+     "br": "72/100 · 8th",
+     "nota": "It is the only international index that compares both countries on this topic. It measures legal commitments, capacity to implement and results in digital accessibility for people with disability, across 137 countries. It does not cover other areas such as jobs, education or physical access. Both countries made the world top ten."
+    },
+    "num": {
+     "au": 80,
+     "br": 72,
+     "ld": 89,
+     "better": "high"
+    },
+    "links": [
+     {
+      "pt": "DARE Index 2020",
+      "en": "DARE Index 2020",
+      "u": "https://www.g3ict.org/upload/Accessible-DARE-Index-2020-Top-Performing-Countries-ENGLISH.pdf"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Força do passaporte",
+     "fonte": "Henley Passport Index",
+     "ed": "dezembro de 2026",
+     "lider": "Singapura, 193 destinos",
+     "au": "182 destinos · 7º",
+     "br": "170 destinos · 15º",
+     "nota": "Quantos dos 227 destinos do mundo aceitam o passaporte sem visto prévio, contando visto na chegada e autorização eletrônica. Na edição de julho de 2026, o Brasil aparecia em 16º. O índice é feito pela Henley & Partners, empresa que vende cidadania e residência por investimento, com dados da IATA. Desde 2025, australianos precisam de visto eletrônico para entrar no Brasil."
+    },
+    "en": {
+     "nome": "Passport power",
+     "fonte": "Henley Passport Index",
+     "ed": "December 2026",
+     "lider": "Singapore, 193 destinations",
+     "au": "182 destinations · 7th",
+     "br": "170 destinations · 15th",
+     "nota": "How many of the world's 227 destinations accept the passport without a prior visa, counting visa on arrival and electronic travel authorities. In the July 2026 edition Brazil was 16th. The index is made by Henley & Partners, a firm that sells citizenship and residence by investment, using IATA data. Since 2025, Australians need an eVisa to enter Brazil."
+    },
+    "rank": {
+     "au": 7,
+     "br": 15,
+     "total": 104
+    },
+    "links": [
+     {
+      "u": "https://www.henleyglobal.com/passport-index/ranking",
+      "pt": "Henley Passport Index",
+      "en": "Henley Passport Index"
+     },
+     {
+      "u": "https://www.aap.com.au/aapreleases/cision20260721ae06131/",
+      "pt": "edição de julho de 2026",
+      "en": "July 2026 edition"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economia",
+  "pt": {
+   "nome": "Economia e dinheiro",
+   "abre": "O tamanho da economia, quanto ela produz por pessoa e o preço do dinheiro em cada país."
+  },
+  "en": {
+   "nome": "Economy and money"
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Tamanho da economia (PIB)",
+     "fonte": "FMI, World Economic Outlook",
+     "ed": "2026 (WEO de outubro)",
+     "lider": "EUA, US$ 32,6 tri",
+     "au": "US$ 2,11 tri · 14º",
+     "br": "US$ 2,65 tri · 10º",
+     "nota": "Em tamanho total, a economia brasileira é maior. Mas tamanho total depende do número de habitantes, então esta linha não tem vencedor: só comparações proporcionais contam. O que vale é o PIB por pessoa, na linha seguinte.",
+     "rel": "Com 7,6 vezes mais gente, o Brasil produz só 1,3 vez mais. Por pessoa, a Austrália produz cerca de seis vezes mais (veja a linha seguinte)."
+    },
+    "en": {
+     "nome": "Size of the economy (GDP)",
+     "fonte": "IMF, World Economic Outlook",
+     "ed": "2026 (October WEO)",
+     "lider": "USA, US$ 32.6 tn",
+     "au": "US$ 2.11 tn · 14th",
+     "br": "US$ 2.65 tn · 10th",
+     "nota": "In total size, Brazil's economy is bigger. But total size depends on how many people live there, so this play has no winner: only per person comparisons count. What matters is GDP per person, in the next play.",
+     "rel": "With 7.6 times more people, Brazil produces only 1.3 times more. Per person, Australia produces about six times more."
+    },
+    "rank": {
+     "au": 14,
+     "br": 10,
+     "total": 192
+    },
+    "abs": true,
+    "links": [
+     {
+      "u": "https://www.imf.org/external/datamapper/NGDPD@WEO/AUS/BRA/USA",
+      "pt": "FMI, World Economic Outlook",
+      "en": "IMF, World Economic Outlook"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "PIB por pessoa",
+     "fonte": "FMI, World Economic Outlook",
+     "ed": "2026 (WEO de outubro)",
+     "lider": "Liechtenstein, US$ 230.417",
+     "au": "US$ 75.172",
+     "br": "US$ 12.397",
+     "nota": "A renda por pessoa australiana é cerca de seis vezes a brasileira. As duas são projeções do FMI para 2026."
+    },
+    "en": {
+     "nome": "GDP per person",
+     "fonte": "IMF, World Economic Outlook",
+     "ed": "2026 (October WEO)",
+     "lider": "Liechtenstein, US$ 230,417",
+     "au": "US$ 75,172",
+     "br": "US$ 12,397",
+     "nota": "Income per person in Australia is about six times Brazil's. Both are IMF projections for 2026."
+    },
+    "num": {
+     "au": 75172,
+     "br": 12397,
+     "ld": 230417,
+     "better": "high"
+    },
+    "fator": {
+     "n": "6×",
+     "c": "au",
+     "pt": "mais renda por pessoa na Austrália",
+     "en": "more income per person in Australia"
+    },
+    "links": [
+     {
+      "u": "https://www.imf.org/external/datamapper/NGDPDPC@WEO/AUS/BRA",
+      "pt": "FMI, Austrália e Brasil",
+      "en": "IMF, Australia and Brazil"
+     },
+     {
+      "u": "https://www.imf.org/external/datamapper/NGDPDPC@WEO/LIE",
+      "pt": "FMI, Liechtenstein",
+      "en": "IMF, Liechtenstein"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Poder de compra por pessoa",
+     "fonte": "Banco Mundial, PIB per capita em PPC",
+     "ed": "2025",
+     "lider": "sem ranking nesta fonte",
+     "au": "72 mil dólares PPC",
+     "br": "23 mil dólares PPC",
+     "nota": "É a renda por pessoa depois de descontar o custo de vida de cada país. O PIB por pessoa em dólares comuns mostra uma diferença de 6 vezes; quando se considera que no Brasil as coisas custam menos, a diferença cai para cerca de 3 vezes, mas continua grande."
+    },
+    "en": {
+     "nome": "Purchasing power per person",
+     "fonte": "World Bank, GDP per capita at PPP",
+     "ed": "2025",
+     "lider": "no ranking in this source",
+     "au": "72k PPP dollars",
+     "br": "23k PPP dollars",
+     "nota": "Income per person after adjusting for the cost of living in each country. In plain dollars the gap is 6 times; once you account for things being cheaper in Brazil, it drops to about 3 times, which is still large."
+    },
+    "num": {
+     "au": 71934,
+     "br": 23433,
+     "better": "high"
+    },
+    "fator": {
+     "n": "3,1×",
+     "c": "au",
+     "pt": "mais poder de compra por pessoa na Austrália",
+     "en": "more purchasing power per person in Australia"
+    },
+    "links": [
+     {
+      "pt": "Banco Mundial",
+      "en": "World Bank",
+      "u": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD?locations=AU-BR"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Inflação em 12 meses",
+     "fonte": "ABS · IBGE",
+     "ed": "out a nov/2026",
+     "lider": "sem ranking",
+     "au": "4,9%",
+     "br": "4,82%",
+     "nota": "Os dois estão acima da meta do seu banco central."
+    },
+    "en": {
+     "nome": "12 month inflation",
+     "fonte": "ABS · IBGE",
+     "ed": "Oct to Nov 2026",
+     "lider": "no ranking",
+     "au": "4.9%",
+     "br": "4.82%",
+     "nota": "Both are above their central bank's target."
+    },
+    "num": {
+     "au": 4.9,
+     "br": 4.82,
+     "better": "low"
+    },
+    "links": [
+     {
+      "u": "https://www.abs.gov.au/media-centre/media-releases/cpi-rose-49-year-october-2026",
+      "pt": "Austrália (ABS)",
+      "en": "Australia (ABS)"
+     },
+     {
+      "u": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html",
+      "pt": "Brasil (IBGE)",
+      "en": "Brazil (IBGE)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Taxa básica de juros",
+     "fonte": "RBA · Copom",
+     "ed": "dez/2026",
+     "lider": "sem ranking",
+     "au": "4,85%",
+     "br": "13,75%",
+     "nota": "A Austrália subiu os juros em novembro. O Brasil parou de cortar e manteve a Selic em novembro e em dezembro."
+    },
+    "en": {
+     "nome": "Policy interest rate",
+     "fonte": "RBA · Copom",
+     "ed": "Dec 2026",
+     "lider": "no ranking",
+     "au": "4.85%",
+     "br": "13.75%",
+     "nota": "Australia raised rates in November. Brazil stopped cutting and held the Selic in November and December."
+    },
+    "num": {
+     "au": 4.85,
+     "br": 13.75,
+     "better": "none"
+    },
+    "links": [
+     {
+      "u": "https://www.rba.gov.au/statistics/cash-rate/",
+      "pt": "RBA",
+      "en": "RBA"
+     },
+     {
+      "u": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros",
+      "pt": "Copom",
+      "en": "Copom"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Juro real",
+     "fonte": "cálculo próprio",
+     "ed": "dez/2026",
+     "lider": "sem ranking",
+     "au": "≈ 0%",
+     "br": "≈ 8,9%",
+     "nota": "Taxa básica menos a inflação de 12 meses de cada país: 4,85% menos 4,9% na Austrália e 13,75% menos 4,82% no Brasil. É o que encarece o crédito no Brasil."
+    },
+    "en": {
+     "nome": "Real interest rate",
+     "fonte": "own calculation",
+     "ed": "Dec 2026",
+     "lider": "no ranking",
+     "au": "≈ 0%",
+     "br": "≈ 8.9%",
+     "nota": "Policy rate minus 12 month inflation in each country: 4.85% minus 4.9% in Australia and 13.75% minus 4.82% in Brazil. It is what makes credit so expensive in Brazil."
+    },
+    "num": {
+     "au": 0,
+     "br": 8.9,
+     "better": "none"
+    },
+    "links": [
+     {
+      "u": "https://www.abs.gov.au/media-centre/media-releases/cpi-rose-49-year-october-2026",
+      "pt": "inflação AU (ABS)",
+      "en": "AU inflation (ABS)"
+     },
+     {
+      "u": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html",
+      "pt": "IPCA (IBGE)",
+      "en": "IPCA (IBGE)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Reservas internacionais",
+     "fonte": "RBA · Banco Central · SAFE",
+     "ed": "nov/2026",
+     "lider": "China, US$ 3,74 tri no total",
+     "au": "≈ US$ 70 bi",
+     "br": "US$ 359,8 bi",
+     "nota": "Austrália: A$ 105,3 bi em novembro de 2026, somando moeda estrangeira, ouro, direitos especiais de saque e a posição no FMI, convertidos a US$ 0,6643 por dólar australiano (câmbio de 30 de novembro). Com câmbio livre e crédito confiável, a Austrália precisa de pouca reserva. O Brasil guarda um colchão grande contra crises do real.",
+     "rel": "Por habitante, a diferença quase some: cerca de US$ 2.500 por pessoa na Austrália e US$ 1.680 no Brasil (calculado aqui)."
+    },
+    "en": {
+     "nome": "Foreign reserves",
+     "fonte": "RBA · Central Bank of Brazil · SAFE",
+     "ed": "Nov 2026",
+     "lider": "China, US$ 3.74 tn in total",
+     "au": "≈ US$ 70 bn",
+     "br": "US$ 359.8 bn",
+     "nota": "Australia: A$ 105.3 bn in November 2026, adding foreign currency, gold, special drawing rights and the IMF position, converted at US$ 0.6643 per Australian dollar (30 November rate). With a floating currency and solid credit, Australia needs few reserves. Brazil keeps a big cushion against crises in the real.",
+     "rel": "Per person the gap almost disappears: about US$ 2,500 per person in Australia and US$ 1,680 in Brazil (calculated here)."
+    },
+    "abs": true,
+    "num": {
+     "au": 70,
+     "br": 359.8,
+     "better": "none"
+    },
+    "links": [
+     {
+      "u": "https://www.rba.gov.au/statistics/frequency/reserve-assets.html",
+      "pt": "RBA",
+      "en": "RBA"
+     },
+     {
+      "u": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
+      "pt": "câmbio (RBA)",
+      "en": "exchange rate (RBA)"
+     },
+     {
+      "u": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202612_Texto_de_estatisticas_do_setor_externo.pdf",
+      "pt": "Banco Central",
+      "en": "Central Bank of Brazil"
+     },
+     {
+      "u": "https://www.safe.gov.cn/en/2021/0203/2045.html",
+      "pt": "China (SAFE)",
+      "en": "China (SAFE)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Dívida externa bruta",
+     "fonte": "ABS · Banco Central",
+     "ed": "set/2026 · jul/2026",
+     "lider": "sem ranking",
+     "au": "A$ 2,89 tri (≈ US$ 2,0 tri)",
+     "br": "US$ 411 bi",
+     "nota": "A dívida australiana é quase toda de bancos e empresas privadas, não do governo.",
+     "rel": "Por habitante, na mesma moeda: cerca de US$ 71.400 na Austrália e US$ 1.920 no Brasil (calculado aqui, com câmbio de US$ 0,6977 por dólar australiano)."
+    },
+    "en": {
+     "nome": "Gross external debt",
+     "fonte": "ABS · Central Bank of Brazil",
+     "ed": "Sep 2026 · Jul 2026",
+     "lider": "no ranking",
+     "au": "A$ 2.89 tn (≈ US$ 2.0 tn)",
+     "br": "US$ 411 bn",
+     "nota": "Australia's debt is almost all owed by banks and private companies, not the government.",
+     "rel": "Per person, in the same currency: about US$ 71,400 in Australia and US$ 1,920 in Brazil (calculated here, at US$ 0.6977 per Australian dollar)."
+    },
+    "abs": true,
+    "links": [
+     {
+      "u": "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/sep-2026",
+      "pt": "Austrália (ABS)",
+      "en": "Australia (ABS)"
+     },
+     {
+      "u": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
+      "pt": "câmbio (RBA)",
+      "en": "exchange rate (RBA)"
+     },
+     {
+      "u": "https://www.jornaldocomercio.com/economia/2026/08/1261273-divida-externa-bruta-e-estimada-em-uss-411125-bilhoes-em-julho-afirma-bc.html",
+      "pt": "Brasil (dado do BC na imprensa)",
+      "en": "Brazil (Central Bank figure, press)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trabalho",
+  "pt": {
+   "nome": "Trabalho, renda e moradia",
+   "abre": "O que mais pesa na decisão de quem pensa em mudar de país: emprego, salário e quanto custa morar."
+  },
+  "en": {
+   "nome": "Work, income and housing"
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Desemprego",
+     "fonte": "ABS · IBGE",
+     "ed": "ago a nov/2026",
+     "lider": "sem ranking",
+     "au": "4,8%",
+     "br": "5,1%",
+     "nota": "Na Austrália, a taxa chegou a 4,9% em outubro, a mais alta desde 2021. No Brasil, empata com a mínima da série."
+    },
+    "en": {
+     "nome": "Unemployment",
+     "fonte": "ABS · IBGE",
+     "ed": "Aug to Nov 2026",
+     "lider": "no ranking",
+     "au": "4.8%",
+     "br": "5.1%",
+     "nota": "In Australia the rate reached 4.9% in October, the highest since 2021. In Brazil it matches the lowest on record."
+    },
+    "num": {
+     "au": 4.8,
+     "br": 5.1,
+     "better": "low"
+    },
+    "links": [
+     {
+      "u": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
+      "pt": "Austrália (ABS)",
+      "en": "Australia (ABS)"
+     },
+     {
+      "u": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf",
+      "pt": "Brasil (IBGE)",
+      "en": "Brazil (IBGE)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Empreendedorismo inicial",
+     "fonte": "Global Entrepreneurship Monitor (GEM)",
+     "ed": "2019, última edição com os dois países",
+     "lider": "sem líder citado na fonte; o Brasil ficou em 4º entre 50 economias",
+     "au": "10,5% dos adultos",
+     "br": "23,3% dos adultos · 4º",
+     "nota": "Parte dos adultos que estão abrindo um negócio ou tocam um negócio com menos de três anos e meio. A Austrália não participa do GEM desde 2019; na edição de 2025, o Brasil marcou 19,4% e ficou em 11º. Atenção: taxa alta não quer dizer só dinamismo. Em países de renda menor, muita gente empreende por falta de emprego, enquanto na Austrália é mais comum empreender dentro das empresas: o país foi o 1º do mundo em empreendedorismo de funcionários no GEM 2019."
+    },
+    "en": {
+     "nome": "Early stage entrepreneurship",
+     "fonte": "Global Entrepreneurship Monitor (GEM)",
+     "ed": "2019, latest edition with both countries",
+     "lider": "no leader named in the source; Brazil was 4th of 50 economies",
+     "au": "10.5% of adults",
+     "br": "23.3% of adults · 4th",
+     "nota": "Share of adults starting a business or running one that is less than three and a half years old. Australia has not taken part in GEM since 2019; in the 2025 edition Brazil scored 19.4% and placed 11th. Note: a high rate is not only a sign of dynamism. In lower income countries many people start businesses for lack of a job, while in Australia it is more common to be entrepreneurial inside companies: the country ranked 1st in the world for employee entrepreneurship in GEM 2019."
+    },
+    "num": {
+     "au": 10.5,
+     "br": 23.3,
+     "better": "high"
+    },
+    "links": [
+     {
+      "pt": "GEM 2019 (Sebrae)",
+      "en": "GEM 2019 (Sebrae)",
+      "u": "https://datasebrae.com.br/wp-content/uploads/2020/06/GEM-2019-Apresenta%C3%A7%C3%A3o-PPT-SEBRAE-FINAL_v3.pdf"
+     },
+     {
+      "pt": "GEM 2019 Austrália (QUT)",
+      "en": "GEM 2019 Australia (QUT)",
+      "u": "https://eprints.qut.edu.au/211612"
+     },
+     {
+      "pt": "GEM 2025 (Sebrae)",
+      "en": "GEM 2025 (Sebrae)",
+      "u": "https://sebraepr.com.br/wp-content/uploads/2026/04/GEM-Apresentacao-Global-Entrepreneurship-Monitor-2025.pdf"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Renda média",
+     "fonte": "ABS · IBGE",
+     "ed": "2026",
+     "lider": "sem ranking",
+     "au": "A$ 2.083,70 por semana (≈ R$ 16.490 por mês em poder de compra)",
+     "br": "R$ 3.812 por mês",
+     "nota": "Medidas diferentes: a australiana é a média de quem trabalha em tempo integral. A brasileira inclui todos os ocupados. A conversão para reais usa a paridade de poder de compra do Banco Mundial, que desconta a diferença de preços entre os países (cálculo próprio)."
+    },
+    "en": {
+     "nome": "Average earnings",
+     "fonte": "ABS · IBGE",
+     "ed": "2026",
+     "lider": "no ranking",
+     "au": "A$ 2,083.70 per week",
+     "br": "R$ 3,812 per month (≈ A$ 481 per week in purchasing power)",
+     "nota": "Different measures: Australia's is the average for full time workers. Brazil's includes everyone in work. The conversion to Australian dollars uses the World Bank purchasing power parity, which adjusts for price differences between the countries (calculated here)."
+    },
+    "links": [
+     {
+      "u": "https://www.abs.gov.au/media-centre/media-releases/average-weekly-earnings-growth-lowest-2022",
+      "pt": "Austrália (ABS)",
+      "en": "Australia (ABS)"
+     },
+     {
+      "u": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf",
+      "pt": "Brasil (IBGE)",
+      "en": "Brazil (IBGE)"
+     },
+     {
+      "u": "https://data.worldbank.org/indicator/PA.NUS.PPP?locations=AU-BR",
+      "pt": "fator PPC (Banco Mundial)",
+      "en": "PPP factor (World Bank)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Salário mínimo em poder de compra",
+     "fonte": "Fair Work · Governo federal · Banco Mundial (PPC)",
+     "ed": "2026 · PPC de 2025",
+     "lider": "sem ranking",
+     "au": "A$ 4.354 por mês (≈ R$ 7.950 em poder de compra)",
+     "br": "R$ 1.621 por mês",
+     "nota": "Para comparar igual, os dois salários mínimos foram levados para o mês e para a mesma jornada de 40 horas por semana: A$ 25,12 por hora na Austrália (o mínimo oficial é A$ 1.004,90 por semana de 38 horas, ou A$ 26,44 por hora) e R$ 9,35 por hora no Brasil (cálculo próprio). As barras convertem o salário do mês em dólares de paridade de poder de compra (PPC), que descontam a diferença de preços entre os países (fator do Banco Mundial). O salário mínimo australiano compra cerca de 4,9 vezes mais. Na prática a diferença é um pouco maior: a jornada legal no Brasil é de 44 horas, contra 38 na Austrália. Pelo divisor oficial de 220 horas, a hora do mínimo brasileiro vale R$ 7,37."
+    },
+    "en": {
+     "nome": "Minimum wage in purchasing power",
+     "fonte": "Fair Work · Federal government · World Bank (PPP)",
+     "ed": "2026 · 2025 PPP",
+     "lider": "no ranking",
+     "au": "A$ 4,354 per month",
+     "br": "R$ 1,621 per month (≈ A$ 890 in purchasing power)",
+     "nota": "To compare like with like, both minimum wages were taken per month and on the same 40 hour week: A$ 25.12 an hour in Australia (the official minimum is A$ 1,004.90 for a 38 hour week, or A$ 26.44 an hour) and R$ 9.35 an hour in Brazil (calculated here). The bars convert the monthly wage into purchasing power parity dollars, which adjust for price differences between the countries (World Bank factor). The Australian minimum wage buys about 4.9 times more. In practice the gap is slightly bigger: Brazil's legal working week is 44 hours, against 38 in Australia. Using the official 220 hour divisor, Brazil's minimum is worth R$ 7.37 an hour."
+    },
+    "num": {
+     "au": 3113,
+     "br": 635,
+     "better": "high"
+    },
+    "fator": {
+     "n": "4,9×",
+     "c": "au",
+     "pt": "mais poder de compra no salário mínimo da Austrália",
+     "en": "more purchasing power on the Australian minimum wage"
+    },
+    "links": [
+     {
+      "u": "https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/july-2026/20260701-minimum-wage-increase-media-release",
+      "pt": "Austrália (Fair Work)",
+      "en": "Australia (Fair Work)"
+     },
+     {
+      "u": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm",
+      "pt": "Brasil (Decreto 12.797)",
+      "en": "Brazil (Decree 12,797)"
+     },
+     {
+      "u": "https://data.worldbank.org/indicator/PA.NUS.PPP?locations=AU-BR",
+      "pt": "fator PPC (Banco Mundial)",
+      "en": "PPP factor (World Bank)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Poder de compra do salário mínimo",
+     "fonte": "Numbeo (Sydney e São Paulo) · The Economist · ACCC · ANP · Apple",
+     "ed": "dez/2026",
+     "lider": "sem ranking",
+     "au": "≈ 1 hora de trabalho",
+     "br": "≈ 5 horas e 40 minutos",
+     "nota": "Quanto tempo uma pessoa que ganha o salário mínimo precisa trabalhar para comprar cada coisa, com os dois salários na mesma jornada de 40 horas por semana: A$ 25,12 por hora na Austrália e R$ 9,35 por hora no Brasil (cálculo próprio). Como a jornada legal brasileira é de 44 horas, a conta é até generosa com o Brasil. O lance é decidido pela cesta de mercado. ¹ Leite (1 litro), pão, arroz, frango, banana e tomate (cerca de 450 g cada) e 12 ovos, com preços médios de Sydney e São Paulo, as maiores cidades de cada país. ² Luz, água, gás e lixo de um apartamento de 85 m². Os preços de mercado são colaborativos (Numbeo); os demais vêm de fontes oficiais. ³ Hyundai i30 2012 automático: média da faixa de preços de venda na Austrália (CarsGuide, A$ 6.380 a A$ 8.910) e valor da Tabela FIPE de outubro de 2026 no Brasil (R$ 47.482). Na Austrália, o carro custa cerca de 1,8 salário mínimo; no Brasil, 29. ⁴ O mais barato de 20 litros nas grandes redes: Kmart (marca própria, A$ 49) e Electrolux na Magazine Luiza (R$ 529). Em Brisbane, a passagem custa 50 centavos, cerca de 1 minuto de salário mínimo."
+    },
+    "en": {
+     "nome": "What a minimum wage buys",
+     "fonte": "Numbeo (Sydney and São Paulo) · The Economist · ACCC · ANP · Apple",
+     "ed": "Dec 2026",
+     "lider": "no ranking",
+     "au": "≈ 1 hour of work",
+     "br": "≈ 5 hours 40 minutes",
+     "nota": "How long someone on the minimum wage has to work to buy each thing, with both wages on the same 40 hour week: A$ 25.12 an hour in Australia and R$ 9.35 an hour in Brazil (calculated here). Since Brazil's legal working week is 44 hours, this is if anything generous to Brazil. The play is decided by the grocery basket. ¹ Milk (1 litre), bread, rice, chicken, bananas and tomatoes (about 450 g each) and 12 eggs, at average prices in Sydney and São Paulo, the largest city in each country. ² Electricity, water, gas and rubbish for an 85 m² apartment. Grocery prices are crowdsourced (Numbeo); the others come from official sources. ³ 2012 Hyundai i30 automatic: midpoint of the sale price range in Australia (CarsGuide, A$ 6,380 to A$ 8,910) and the October 2026 FIPE table value in Brazil (R$ 47,482). In Australia the car costs about 1.8 months of minimum wage; in Brazil, 29. ⁴ The cheapest 20 litre model at the big chains: Kmart (own brand, A$ 49) and Electrolux at Magazine Luiza (R$ 529). In Brisbane a bus fare costs 50 cents, about 1 minute of minimum wage."
+    },
+    "num": {
+     "au": 64,
+     "br": 340,
+     "better": "low"
+    },
+    "fator": {
+     "n": "5,3×",
+     "c": "br",
+     "pt": "mais tempo de trabalho no Brasil para pagar a mesma cesta de mercado",
+     "en": "more working time in Brazil to pay for the same grocery basket"
+    },
+    "itens": [
+     {
+      "pt": "Cesta de 7 itens no mercado ¹",
+      "en": "Basket of 7 grocery items ¹",
+      "au": 63.9,
+      "br": 339.6
+     },
+     {
+      "pt": "Big Mac",
+      "en": "Big Mac",
+      "au": 20.3,
+      "br": 153.3
+     },
+     {
+      "pt": "1 litro de gasolina",
+      "en": "1 litre of petrol",
+      "au": 4.3,
+      "br": 41.4
+     },
+     {
+      "pt": "Passagem de ônibus",
+      "en": "Bus fare",
+      "au": 10.7,
+      "br": 34
+     },
+     {
+      "pt": "Contas da casa no mês ²",
+      "en": "Monthly household bills ²",
+      "au": 798,
+      "br": 3327.7
+     },
+     {
+      "pt": "Micro-ondas básico de 20 litros ⁴",
+      "en": "Basic 20 litre microwave ⁴",
+      "au": 117,
+      "br": 3393.9
+     },
+     {
+      "pt": "iPhone 17 (256 GB)",
+      "en": "iPhone 17 (256 GB)",
+      "au": 3700.0,
+      "br": 53256.0
+     },
+     {
+      "pt": "Carro usado: Hyundai i30 2012 ³",
+      "en": "Used car: 2012 Hyundai i30 ³",
+      "au": 18258.5,
+      "br": 304634.6
+     }
+    ],
+    "links": [
+     {
+      "pt": "Numbeo Sydney",
+      "en": "Numbeo Sydney",
+      "u": "https://www.numbeo.com/cost-of-living/in/Sydney"
+     },
+     {
+      "pt": "Numbeo São Paulo",
+      "en": "Numbeo São Paulo",
+      "u": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo"
+     },
+     {
+      "u": "https://www.economist.com/big-mac-index",
+      "pt": "Big Mac (The Economist)",
+      "en": "Big Mac (The Economist)"
+     },
+     {
+      "pt": "gasolina AU (ACCC)",
+      "en": "petrol AU (ACCC)",
+      "u": "https://www.accc.gov.au/system/files/weekly-fuel-price-monitoring-report-24-july-2026.pdf"
+     },
+     {
+      "u": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arq-sintese-semanal/2026/sintese-precos-51.pdf",
+      "pt": "gasolina BR (ANP)",
+      "en": "petrol BR (ANP)"
+     },
+     {
+      "u": "https://www.apple.com/au/shop/buy-iphone/iphone-17",
+      "pt": "iPhone AU (Apple)",
+      "en": "iPhone AU (Apple)"
+     },
+     {
+      "u": "https://www.apple.com/br/shop/buy-iphone/iphone-17",
+      "pt": "iPhone BR (Apple)",
+      "en": "iPhone BR (Apple)"
+     },
+     {
+      "pt": "i30 AU (CarsGuide)",
+      "en": "i30 AU (CarsGuide)",
+      "u": "https://carsguide.com.au/hyundai/i30/price/2012"
+     },
+     {
+      "pt": "i30 BR (FIPE)",
+      "en": "i30 BR (FIPE)",
+      "u": "https://www.tabelafipebrasil.com/carros/HYUNDAI/I30-20-16V-145CV-5P-AUT/2012-Gasolina"
+     },
+     {
+      "pt": "micro-ondas AU (Kmart)",
+      "en": "microwave AU (Kmart)",
+      "u": "https://www.kmart.com.au/product/20l-compact-microwave-43462605/"
+     },
+     {
+      "pt": "micro-ondas BR (Magalu)",
+      "en": "microwave BR (Magalu)",
+      "u": "https://m.magazineluiza.com.br/busca/microondas+electrolux+20l/"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Aluguel mediano",
+     "fonte": "Cotality",
+     "ed": "set/2026",
+     "lider": "sem ranking",
+     "au": "A$ 713 por semana (≈ R$ 5.640 por mês em poder de compra)",
+     "br": "sem dado atualizado",
+     "nota": "Na Austrália, quem aluga compromete 33,7% da renda bruta, logo abaixo do recorde de junho de 2026 (33,8%)."
+    },
+    "en": {
+     "nome": "Median rent",
+     "fonte": "Cotality",
+     "ed": "Sep 2026",
+     "lider": "no ranking",
+     "au": "A$ 713 per week",
+     "br": "no recent data",
+     "nota": "In Australia, renters spend 33.7% of gross income on rent, just below the June 2026 record (33.8%)."
+    },
+    "links": [
+     {
+      "u": "https://www.cotality.com/au/insights/articles/rental-growth-loses-momentum-as-vacancy-rates-rise",
+      "pt": "Cotality",
+      "en": "Cotality"
+     },
+     {
+      "u": "https://www.cotality.com/au/insights/articles/housing-affordability-remains-near-record-lows-despite-falling-home-prices",
+      "pt": "comprometimento da renda (Cotality e ANZ)",
+      "en": "share of income (Cotality and ANZ)"
+     },
+     {
+      "u": "https://data.worldbank.org/indicator/PA.NUS.PPP?locations=AU-BR",
+      "pt": "fator PPC (Banco Mundial)",
+      "en": "PPP factor (World Bank)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "educacao",
+  "pt": {
+   "nome": "Educação e ciência",
+   "abre": "Da escola à universidade, e a capacidade de transformar conhecimento em inovação."
+  },
+  "en": {
+   "nome": "Education and science"
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Capital humano",
+     "fonte": "Banco Mundial, Human Capital Index Plus",
+     "ed": "2026 (dados de 2025)",
+     "lider": "Japão, 283,8",
+     "au": "270,0 · 5º",
+     "br": "202,9 · 67º",
+     "nota": "Estima, numa escala de 0 a 325, quanto da capacidade produtiva de uma criança nascida hoje ela vai realizar, somando saúde, escola e aprendizado no trabalho. A maior distância está na educação (160,8 contra 114,5); a menor, na saúde (48,0 contra 44,4). É a nova versão do índice, lançada em fevereiro de 2026 e que não se compara com a antiga. As posições foram calculadas entre as 162 economias com dados."
+    },
+    "en": {
+     "nome": "Human capital",
+     "fonte": "World Bank, Human Capital Index Plus",
+     "ed": "2026 (2025 data)",
+     "lider": "Japan, 283.8",
+     "au": "270.0 · 5th",
+     "br": "202.9 · 67th",
+     "nota": "Estimates, on a 0 to 325 scale, how much of their productive potential a child born today will reach, adding up health, schooling and on the job learning. The biggest gap is education (160.8 against 114.5); the smallest, health (48.0 against 44.4). It is the new version of the index, launched in February 2026 and not comparable with the old one. Positions were calculated among the 162 economies with data."
+    },
+    "rank": {
+     "au": 5,
+     "br": 67,
+     "total": 162
+    },
+    "links": [
+     {
+      "u": "https://www.worldbank.org/en/news/press-release/2026/02/12/human-capital-nutrition-learning-skills-deficits-reduce-future-earnings",
+      "pt": "Banco Mundial",
+      "en": "World Bank"
+     },
+     {
+      "u": "https://api.worldbank.org/v2/country/all/indicator/HD_HCIP_OVRL_TO?format=json&per_page=20000",
+      "pt": "dados",
+      "en": "data"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "PISA · matemática",
+     "fonte": "OCDE",
+     "ed": "2025",
+     "lider": "Singapura e regiões da China no topo",
+     "au": "478",
+     "br": "377",
+     "nota": "Em leitura, 491 (Austrália) e 408 (Brasil). Em ciências, 509 e 409. A Austrália caiu 9 pontos em matemática desde 2022, mas segue acima da média da OCDE em tudo. O Brasil está entre os países que mais avançaram desde 2006, ainda longe da média."
+    },
+    "en": {
+     "nome": "PISA · maths",
+     "fonte": "OECD",
+     "ed": "2025",
+     "lider": "Singapore and Chinese regions at the top",
+     "au": "478",
+     "br": "377",
+     "nota": "In reading, 491 (Australia) and 408 (Brazil). In science, 509 and 409. Australia fell 9 points in maths since 2022 but stays above the OECD average in every subject. Brazil is among the countries that improved most since 2006, still far from the average."
+    },
+    "num": {
+     "au": 478,
+     "br": 377,
+     "better": "high"
+    },
+    "links": [
+     {
+      "u": "https://www.acer.org/my/news/article/pisa-2025-australian-students-outperform-oecd-average-in-worlds-largest-learning-assessment",
+      "pt": "Austrália (ACER)",
+      "en": "Australia (ACER)"
+     },
+     {
+      "u": "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt",
+      "pt": "Brasil (OCDE)",
+      "en": "Brazil (OECD)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Melhor universidade",
+     "fonte": "QS World University Rankings",
+     "ed": "2027",
+     "lider": "MIT (EUA)",
+     "au": "UNSW · 19º",
+     "br": "USP · 133º",
+     "nota": "A Austrália tem 9 universidades entre as 100 melhores do mundo. O Brasil, com 7,6 vezes mais habitantes, não tem nenhuma."
+    },
+    "en": {
+     "nome": "Best university",
+     "fonte": "QS World University Rankings",
+     "ed": "2027",
+     "lider": "MIT (USA)",
+     "au": "UNSW · 19th",
+     "br": "USP · 133rd",
+     "nota": "Australia has 9 universities in the world top 100. Brazil, with 7.6 times more people, has none."
+    },
+    "rank": {
+     "au": 19,
+     "br": 133,
+     "total": 1504
+    },
+    "links": [
+     {
+      "u": "https://www.unsw.edu.au/newsroom/news/2026/06/unsw-claims-australias-top-spot-for-the-first-time-in-preeminent-world-university-rankings",
+      "pt": "Austrália (UNSW)",
+      "en": "Australia (UNSW)"
+     },
+     {
+      "u": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/qs-world-university-rankings-2027-302803709.html",
+      "pt": "Brasil (QS)",
+      "en": "Brazil (QS)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Universidades no top 100 do mundo",
+     "fonte": "QS World University Rankings",
+     "ed": "2027",
+     "lider": "EUA, com o maior número",
+     "au": "9 universidades",
+     "br": "nenhuma",
+     "nota": "As nove australianas: UNSW (19º), Melbourne (22º), Sydney (28º), ANU (29º), Monash (31º), Queensland (40º), Western Australia (77º), Adelaide University (79º) e UTS (87º). Todas são públicas, assim como a USP, a melhor do Brasil (133º). Não existe um ranking mundial só de universidades públicas, mas nos dois países as melhores são públicas.",
+     "rel": "Por habitante, a Austrália tem cerca de 3 universidades no top 100 a cada 10 milhões de pessoas (cálculo próprio). O Brasil, com 214 milhões, não tem nenhuma."
+    },
+    "en": {
+     "nome": "Universities in the world top 100",
+     "fonte": "QS World University Rankings",
+     "ed": "2027",
+     "lider": "USA, with the most",
+     "au": "9 universities",
+     "br": "none",
+     "nota": "The nine Australian ones: UNSW (19th), Melbourne (22nd), Sydney (28th), ANU (29th), Monash (31st), Queensland (40th), Western Australia (77th), Adelaide University (79th) and UTS (87th). All are public, as is USP, Brazil's best (133rd). There is no world ranking of public universities only, but in both countries the best ones are public.",
+     "rel": "Per person, Australia has about 3 top 100 universities for every 10 million people (calculated here). Brazil, with 214 million, has none."
+    },
+    "abs": true,
+    "num": {
+     "au": 0.32,
+     "br": 0,
+     "better": "high"
+    },
+    "links": [
+     {
+      "u": "https://www.topuniversities.com/world-university-rankings",
+      "pt": "QS World University Rankings",
+      "en": "QS World University Rankings"
+     },
+     {
+      "u": "https://aapnews.aap.com.au/news/australian-unis-punch-above-their-weight-in-rankings",
+      "pt": "Austrália (AAP)",
+      "en": "Australia (AAP)"
+     },
+     {
+      "u": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/qs-world-university-rankings-2027-302803709.html",
+      "pt": "Brasil (QS)",
+      "en": "Brazil (QS)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Inovação",
+     "fonte": "WIPO, Global Innovation Index",
+     "ed": "2026",
+     "lider": "Suíça, nota 66,7",
+     "au": "20º",
+     "br": "53º",
+     "nota": "Pelo sexto ano seguido, o Brasil é a única economia da América Latina e Caribe que a OMPI classifica como acima do esperado para o seu nível de desenvolvimento."
+    },
+    "en": {
+     "nome": "Innovation",
+     "fonte": "WIPO, Global Innovation Index",
+     "ed": "2026",
+     "lider": "Switzerland, score 66.7",
+     "au": "20th",
+     "br": "53rd",
+     "nota": "For the sixth year running, Brazil is the only economy in Latin America and the Caribbean that WIPO rates as performing above expectations for its level of development."
+    },
+    "rank": {
+     "au": 20,
+     "br": 53,
+     "total": 139
+    },
+    "links": [
+     {
+      "u": "https://www.wipo.int/edocs/gii-ranking/2026/au.pdf",
+      "pt": "Austrália (OMPI)",
+      "en": "Australia (WIPO)"
+     },
+     {
+      "u": "https://www.wipo.int/edocs/gii-ranking/2026/br.pdf",
+      "pt": "Brasil (OMPI)",
+      "en": "Brazil (WIPO)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Prêmios Nobel",
+     "fonte": "Fundação Nobel, por país de afiliação",
+     "ed": "até 2026",
+     "lider": "EUA, com o maior número",
+     "au": "15 laureados",
+     "br": "1 laureado",
+     "nota": "A contagem segue o país que a própria Fundação Nobel associa a cada laureado. O único nome ligado ao Brasil é Peter Medawar (Medicina, 1960), que nasceu no Brasil mas fez carreira como cidadão britânico. Nenhum cidadão brasileiro ganhou o prêmio. O australiano mais recente é Richard Robson (Química, 2025).",
+     "rel": "As barras mostram laureados por milhão de habitantes (cálculo próprio): 0,54 na Austrália e 0,005 no Brasil."
+    },
+    "en": {
+     "nome": "Nobel Prizes",
+     "fonte": "Nobel Foundation, by country of affiliation",
+     "ed": "to 2026",
+     "lider": "USA, with the most",
+     "au": "15 laureates",
+     "br": "1 laureate",
+     "nota": "The count follows the country the Nobel Foundation links to each laureate. The only name linked to Brazil is Peter Medawar (Medicine, 1960), who was born in Brazil but built his career as a British citizen. No Brazilian citizen has won the prize. The most recent Australian is Richard Robson (Chemistry, 2025).",
+     "rel": "Laureates per million people (calculated here): 0.54 in Australia and 0.005 in Brazil."
+    },
+    "abs": true,
+    "num": {
+     "au": 0.54,
+     "br": 0.0047,
+     "better": "high"
+    },
+    "fator": {
+     "n": "115×",
+     "c": "au",
+     "pt": "mais Nobel por habitante na Austrália",
+     "en": "more Nobel Prizes per person in Australia"
+    },
+    "links": [
+     {
+      "pt": "laureados por país",
+      "en": "laureates by country",
+      "u": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country"
+     },
+     {
+      "pt": "Medawar",
+      "en": "Medawar",
+      "u": "https://www.nobelprize.org/prizes/medicine/1960/medawar/facts/"
+     },
+     {
+      "pt": "Química 2025",
+      "en": "Chemistry 2025",
+      "u": "https://www.nobelprize.org/prizes/chemistry/2025/summary/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "saude",
+  "pt": {
+   "nome": "Saúde, fome e bem-estar",
+   "abre": "Os índices gerais de desenvolvimento, quanto se vive, se ainda há fome, como anda a saúde mental e como as pessoas avaliam a própria vida."
+  },
+  "en": {
+   "nome": "Health, hunger and wellbeing",
+   "abre": "The overall development indices, how long people live, whether hunger remains, how mental health is doing and how people rate their own lives."
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Desenvolvimento humano (IDH)",
+     "fonte": "PNUD",
+     "ed": "2026",
+     "lider": "Islândia, 0,975",
+     "au": "8º · 0,961",
+     "br": "83º · 0,798",
+     "nota": "O IDH junta expectativa de vida, escolaridade e renda."
+    },
+    "en": {
+     "nome": "Human development (HDI)",
+     "fonte": "UNDP",
+     "ed": "2026",
+     "lider": "Iceland, 0.975",
+     "au": "8th · 0.961",
+     "br": "83rd · 0.798",
+     "nota": "The HDI combines life expectancy, schooling and income."
+    },
+    "rank": {
+     "au": 8,
+     "br": 83,
+     "total": 193
+    },
+    "links": [
+     {
+      "u": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
+      "pt": "tabela do PNUD",
+      "en": "UNDP table"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Progresso social",
+     "fonte": "Social Progress Imperative, Social Progress Index",
+     "ed": "2026",
+     "lider": "Noruega, 91,73",
+     "au": "87,52 · 13º",
+     "br": "72,74 · 51º",
+     "nota": "Junta 57 indicadores de resultado, sem renda: necessidades básicas, saúde, moradia, educação, direitos e oportunidades, em 171 países. O Brasil ganha em moradia (87,18 contra 84,90), puxado pela insatisfação com o preço da casa na Austrália, onde o país fica em 143º de 171. O relatório aponta o Brasil como o melhor desempenho entre as grandes economias emergentes."
+    },
+    "en": {
+     "nome": "Social progress",
+     "fonte": "Social Progress Imperative, Social Progress Index",
+     "ed": "2026",
+     "lider": "Norway, 91.73",
+     "au": "87.52 · 13th",
+     "br": "72.74 · 51st",
+     "nota": "Combines 57 outcome indicators, with no income: basic needs, health, housing, education, rights and opportunity, in 171 countries. Brazil wins on housing (87.18 against 84.90), driven by dissatisfaction with housing affordability in Australia, where the country ranks 143rd of 171. The report names Brazil the top performer among major emerging economies."
+    },
+    "rank": {
+     "au": 13,
+     "br": 51,
+     "total": 171
+    },
+    "links": [
+     {
+      "u": "https://www.socialprogress.org/social-progress-index",
+      "pt": "Social Progress Index",
+      "en": "Social Progress Index"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Expectativa de vida",
+     "fonte": "PNUD · IBGE",
+     "ed": "2025",
+     "lider": "sem ranking único",
+     "au": "84,2 anos",
+     "br": "76,9 anos",
+     "nota": "Fontes diferentes: o dado australiano é do PNUD (Relatório de Desenvolvimento Humano 2026); o brasileiro é do IBGE, recorde da série. A mortalidade infantil no Brasil foi de 12,0 por mil em 2025."
+    },
+    "en": {
+     "nome": "Life expectancy",
+     "fonte": "UNDP · IBGE",
+     "ed": "2025",
+     "lider": "no single ranking",
+     "au": "84.2 years",
+     "br": "76.9 years",
+     "nota": "Different sources: Australia's figure is from the UNDP (Human Development Report 2026); Brazil's from IBGE, a record high. Infant mortality in Brazil was 12.0 per thousand in 2025."
+    },
+    "num": {
+     "au": 84.2,
+     "br": 76.9,
+     "better": "high"
+    },
+    "links": [
+     {
+      "u": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
+      "pt": "Austrália (PNUD)",
+      "en": "Australia (UNDP)"
+     },
+     {
+      "u": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48760-tabuasmortalidade2026",
+      "pt": "Brasil (IBGE)",
+      "en": "Brazil (IBGE)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Mapa da Fome",
+     "fonte": "FAO, relatório SOFI",
+     "ed": "2026 (média de 2023 a 2025)",
+     "lider": "sem ranking",
+     "au": "fora do mapa",
+     "br": "fora do mapa",
+     "nota": "A FAO coloca no mapa os países com 2,5% ou mais da população subalimentada. O Brasil saiu do mapa de novo no relatório de 2025 e continua fora no de 2026, com a média de 2023 a 2025. A Austrália também está abaixo de 2,5%."
+    },
+    "en": {
+     "nome": "Hunger Map",
+     "fonte": "FAO, SOFI report",
+     "ed": "2026 (2023 to 2025 average)",
+     "lider": "no ranking",
+     "au": "off the map",
+     "br": "off the map",
+     "nota": "The FAO puts on the map countries where 2.5% or more of the population is undernourished. Brazil left the map again in the 2025 report and stays off it in 2026, on the 2023 to 2025 average. Australia is also below 2.5%."
+    },
+    "links": [
+     {
+      "u": "https://openknowledge.fao.org/handle/20.500.14283/cd8306en",
+      "pt": "FAO, SOFI 2026",
+      "en": "FAO, SOFI 2026"
+     },
+     {
+      "u": "https://www.gov.br/secretariageral/pt-br/consea/relatorio-sofi-2026/relatorio-sofi-2026-o-estado-da-seguranca-alimentar-e-nutricional-no-mundo",
+      "pt": "Governo federal",
+      "en": "Brazilian government"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Insegurança alimentar",
+     "fonte": "FAO, relatório SOFI",
+     "ed": "2026 (média de 2023 a 2025)",
+     "lider": "sem ranking",
+     "au": "15,1% da população",
+     "br": "9,6% da população",
+     "nota": "Parte da população em insegurança alimentar moderada ou grave, medida pela mesma escala de experiência da FAO (FIES): gente que, em algum momento do ano, comeu menos ou pior por falta de dinheiro. O número brasileiro vem da pesquisa do IBGE, ajustado pela FAO; o australiano é estimativa da FAO a partir da Gallup World Poll. No Brasil a taxa caiu de 22,1% (2020 a 2022) para 9,6%; na Austrália, subiu de 11,4% para 15,1%. Fome grave: 0,6% no Brasil e 4,4% na Austrália. O Global Hunger Index não entra no placar porque não avalia a Austrália nem a maioria dos países ricos; nele, o Brasil tem fome baixa, nota 5,5."
+    },
+    "en": {
+     "nome": "Food insecurity",
+     "fonte": "FAO, SOFI report",
+     "ed": "2026 (2023 to 2025 average)",
+     "lider": "no ranking",
+     "au": "15.1% of people",
+     "br": "9.6% of people",
+     "nota": "Share of the population in moderate or severe food insecurity, measured on the same FAO experience scale (FIES): people who at some point in the year ate less or worse for lack of money. Brazil's figure comes from the IBGE survey, adjusted by FAO; Australia's is an FAO estimate from the Gallup World Poll. In Brazil the rate fell from 22.1% (2020 to 2022) to 9.6%; in Australia it rose from 11.4% to 15.1%. Severe food insecurity: 0.6% in Brazil and 4.4% in Australia. The Global Hunger Index does not count here because it does not assess Australia or most rich countries; on it, Brazil has low hunger, a score of 5.5."
+    },
+    "num": {
+     "au": 15.1,
+     "br": 9.6,
+     "better": "low"
+    },
+    "fator": {
+     "n": "1,6×",
+     "c": "au",
+     "pt": "mais insegurança alimentar na Austrália",
+     "en": "more food insecurity in Australia"
+    },
+    "links": [
+     {
+      "u": "https://www.fao.org/faostat/en/#data/FS",
+      "pt": "FAOSTAT",
+      "en": "FAOSTAT"
+     },
+     {
+      "u": "https://www.globalhungerindex.org/brazil.html",
+      "pt": "Global Hunger Index, Brasil",
+      "en": "Global Hunger Index, Brazil"
+     },
+     {
+      "u": "https://www.globalhungerindex.org/methodology.html",
+      "pt": "metodologia do GHI",
+      "en": "GHI methodology"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Ansiedade",
+     "fonte": "OMS, Depression and Other Common Mental Disorders",
+     "ed": "2017 (estimativas de 2015)",
+     "lider": "maior taxa do mundo: Brasil, 9,3%",
+     "au": "7,0% da população",
+     "br": "9,3% da população",
+     "nota": "Parte da população com algum transtorno de ansiedade. O Brasil tem a maior taxa do mundo nesse levantamento, cerca de três vezes a média mundial de 3,6%. A Austrália é a segunda maior da sua região, atrás da Nova Zelândia. É o último levantamento da OMS com números por país; estimativas mais novas do IHME não estão abertas para consulta."
+    },
+    "en": {
+     "nome": "Anxiety",
+     "fonte": "WHO, Depression and Other Common Mental Disorders",
+     "ed": "2017 (2015 estimates)",
+     "lider": "highest rate in the world: Brazil, 9.3%",
+     "au": "7.0% of people",
+     "br": "9.3% of people",
+     "nota": "Share of the population with an anxiety disorder. Brazil has the highest rate in the world in this survey, about three times the world average of 3.6%. Australia is second highest in its region, behind New Zealand. It is the latest WHO survey with figures by country; newer IHME estimates are not openly available."
+    },
+    "num": {
+     "au": 7,
+     "br": 9.3,
+     "better": "low"
+    },
+    "links": [
+     {
+      "u": "https://www.who.int/publications/i/item/depression-global-health-estimates",
+      "pt": "OMS",
+      "en": "WHO"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Depressão",
+     "fonte": "OMS, Depression and Other Common Mental Disorders",
+     "ed": "2017 (estimativas de 2015)",
+     "lider": "maior taxa do mundo: Ucrânia, 6,3%",
+     "au": "5,9% da população",
+     "br": "5,8% da população",
+     "nota": "Os dois países estão entre os quatro com mais depressão no mundo, quase empatados. A Austrália divide o 2º lugar com Estados Unidos e Estônia, e o Brasil vem logo atrás, em 4º."
+    },
+    "en": {
+     "nome": "Depression",
+     "fonte": "WHO, Depression and Other Common Mental Disorders",
+     "ed": "2017 (2015 estimates)",
+     "lider": "highest rate in the world: Ukraine, 6.3%",
+     "au": "5.9% of people",
+     "br": "5.8% of people",
+     "nota": "Both countries are among the four with the most depression in the world, almost tied. Australia shares 2nd place with the United States and Estonia, and Brazil comes right after, in 4th."
+    },
+    "num": {
+     "au": 5.9,
+     "br": 5.8,
+     "ld": 6.3,
+     "better": "low"
+    },
+    "links": [
+     {
+      "u": "https://www.who.int/publications/i/item/depression-global-health-estimates",
+      "pt": "OMS",
+      "en": "WHO"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Felicidade",
+     "fonte": "World Happiness Report",
+     "ed": "2026",
+     "lider": "Finlândia",
+     "au": "15º",
+     "br": "32º",
+     "nota": "Os dois países registram queda no bem-estar dos jovens."
+    },
+    "en": {
+     "nome": "Happiness",
+     "fonte": "World Happiness Report",
+     "ed": "2026",
+     "lider": "Finland",
+     "au": "15th",
+     "br": "32nd",
+     "nota": "Both countries show falling wellbeing among young people."
+    },
+    "rank": {
+     "au": 15,
+     "br": 32,
+     "total": 147
+    },
+    "links": [
+     {
+      "u": "https://data.worldhappiness.report/table",
+      "pt": "World Happiness Report",
+      "en": "World Happiness Report"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "desigualdade",
+  "pt": {
+   "nome": "Desigualdade, racismo e povos originários",
+   "abre": "Como a riqueza se divide, como cada país recebe quem é diferente e como trata quem já estava aqui antes da colonização."
+  },
+  "en": {
+   "nome": "Inequality, racism and First Peoples"
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Desigualdade de renda (Gini)",
+     "fonte": "ABS · IBGE",
+     "ed": "2022-23 · 2025",
+     "lider": "sem ranking",
+     "au": "0,307",
+     "br": "0,511",
+     "nota": "Vai de 0 a 1: quanto maior, mais desigual. As medidas não são idênticas: a australiana usa a renda disponível ajustada por família; a brasileira, a renda domiciliar por pessoa. Na OCDE, a Austrália é a 16ª mais desigual de 37 países."
+    },
+    "en": {
+     "nome": "Income inequality (Gini)",
+     "fonte": "ABS · IBGE",
+     "ed": "2022-23 · 2025",
+     "lider": "no ranking",
+     "au": "0.307",
+     "br": "0.511",
+     "nota": "Runs from 0 to 1: the higher, the more unequal. The measures are not identical: Australia's uses household disposable income adjusted by household; Brazil's, household income per person. In the OECD, Australia is the 16th most unequal of 37 countries."
+    },
+    "num": {
+     "au": 0.307,
+     "br": 0.511,
+     "better": "low"
+    },
+    "links": [
+     {
+      "u": "https://www.abs.gov.au/statistics/measuring-what-matters/measuring-what-matters-themes-and-indicators/prosperous/income-and-wealth-inequality",
+      "pt": "Austrália (ABS)",
+      "en": "Australia (ABS)"
+     },
+     {
+      "u": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2012-agencia-de-noticias/noticias/46579-rendimento-medio-da-populacao-brasileira-atinge-r-3-367-em-2025.html",
+      "pt": "Brasil (IBGE)",
+      "en": "Brazil (IBGE)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Mobilidade social",
+     "fonte": "Fórum Econômico Mundial, Global Social Mobility Index",
+     "ed": "2020, única edição",
+     "lider": "Dinamarca, 85,2",
+     "au": "75,1 · 16º",
+     "br": "52,1 · 60º",
+     "nota": "Mede, em 82 países, as condições para alguém nascido pobre subir na vida: saúde, acesso e qualidade da educação, tecnologia, trabalho, salário justo, proteção social e instituições. É de 2020 e nunca foi atualizado, mas é o único ranking internacional de mobilidade social com os dois países."
+    },
+    "en": {
+     "nome": "Social mobility",
+     "fonte": "World Economic Forum, Global Social Mobility Index",
+     "ed": "2020, only edition",
+     "lider": "Denmark, 85.2",
+     "au": "75.1 · 16th",
+     "br": "52.1 · 60th",
+     "nota": "Measures, in 82 countries, the conditions for someone born poor to get ahead: health, access to and quality of education, technology, work, fair wages, social protection and institutions. It is from 2020 and was never updated, but it is the only international social mobility ranking with both countries."
+    },
+    "rank": {
+     "au": 16,
+     "br": 60,
+     "total": 82
+    },
+    "links": [
+     {
+      "u": "https://www3.weforum.org/docs/Global_Social_Mobility_Report.pdf",
+      "pt": "relatório do WEF",
+      "en": "WEF report"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Escravidão moderna",
+     "fonte": "Walk Free, Global Slavery Index",
+     "ed": "2023 (estimativas de 2021)",
+     "lider": "menor taxa: Suíça e Noruega, 0,5 por mil",
+     "au": "1,6 por mil habitantes",
+     "br": "5,0 por mil habitantes",
+     "nota": "Estimativa de pessoas em trabalho forçado ou casamento forçado: cerca de 41 mil na Austrália e 1,05 milhão no Brasil. Na resposta do governo ao problema, a Austrália tem 67 de 100, a melhor da Ásia-Pacífico; o Brasil, 51. A taxa é modelada a partir de pesquisas da Gallup em parte dos países, método que recebe críticas de pesquisadores desde as primeiras edições."
+    },
+    "en": {
+     "nome": "Modern slavery",
+     "fonte": "Walk Free, Global Slavery Index",
+     "ed": "2023 (2021 estimates)",
+     "lider": "lowest: Switzerland and Norway, 0.5 per thousand",
+     "au": "1.6 per thousand people",
+     "br": "5.0 per thousand people",
+     "nota": "Estimated people in forced labour or forced marriage: about 41,000 in Australia and 1.05 million in Brazil. On government response, Australia scores 67 out of 100, the best in Asia-Pacific; Brazil, 51. The rate is modelled from Gallup surveys in some of the countries, a method researchers have criticised since the first editions."
+    },
+    "num": {
+     "au": 1.6,
+     "br": 5.0,
+     "better": "low"
+    },
+    "fator": {
+     "n": "3,1×",
+     "c": "br",
+     "pt": "mais escravidão moderna por habitante no Brasil",
+     "en": "more modern slavery per person in Brazil"
+    },
+    "links": [
+     {
+      "u": "https://www.walkfree.org/global-slavery-index/country-studies/australia/",
+      "pt": "Walk Free, Austrália",
+      "en": "Walk Free, Australia"
+     },
+     {
+      "u": "https://cdn.walkfree.org/content/uploads/2023/09/28133323/GSI-Snapshot-Brazil.pdf",
+      "pt": "Walk Free, Brasil",
+      "en": "Walk Free, Brazil"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Aceitação de imigrantes",
+     "fonte": "Gallup, Migrant Acceptance Index",
+     "ed": "2016-17",
+     "lider": "Islândia, 8,26",
+     "au": "7,98 de 9",
+     "br": "6,38 de 9",
+     "nota": "O índice vai de 0 a 9 e pergunta se a pessoa acha bom ter imigrantes morando no país, como vizinhos e casando com alguém da família. É o único ranking de xenofobia com os dois países na mesma edição. Na edição de 2019, a Austrália subiu para 8,28 e ficou em 4º lugar; o Brasil não aparece no resumo publicado."
+    },
+    "en": {
+     "nome": "Acceptance of migrants",
+     "fonte": "Gallup, Migrant Acceptance Index",
+     "ed": "2016-17",
+     "lider": "Iceland, 8.26",
+     "au": "7.98 out of 9",
+     "br": "6.38 out of 9",
+     "nota": "The index runs from 0 to 9 and asks whether people think it is good to have migrants living in the country, as neighbours and marrying into the family. It is the only xenophobia ranking with both countries in the same edition. In 2019 Australia rose to 8.28 and placed 4th; Brazil is not in the published summary."
+    },
+    "num": {
+     "au": 7.98,
+     "br": 6.38,
+     "ld": 8.26,
+     "better": "high"
+    },
+    "links": [
+     {
+      "pt": "Gallup 2017",
+      "en": "Gallup 2017",
+      "u": "https://news.gallup.com/poll/216377/new-index-shows-least-accepting-countries-migrants.aspx"
+     },
+     {
+      "pt": "Gallup 2019",
+      "en": "Gallup 2019",
+      "u": "https://news.gallup.com/poll/320669/canada-migrants-sixth-place.aspx"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Rejeição a vizinhos de outra raça",
+     "fonte": "World Values Survey, onda 7 (King's College London)",
+     "ed": "2018",
+     "lider": "sem ranking único",
+     "au": "4% não querem",
+     "br": "1% não querem",
+     "nota": "Parte das pessoas que dizem não querer vizinhos de outra raça. Para imigrantes como vizinhos, 9% na Austrália e 3% no Brasil. Atenção: é preconceito declarado em pesquisa, não mede o racismo estrutural, que aparece em renda, violência policial e acesso a serviços. Não existe um índice internacional de racismo que compare os dois países de forma confiável."
+    },
+    "en": {
+     "nome": "Not wanting neighbours of another race",
+     "fonte": "World Values Survey, wave 7 (King's College London)",
+     "ed": "2018",
+     "lider": "no single ranking",
+     "au": "4% would not",
+     "br": "1% would not",
+     "nota": "Share of people who say they would not want neighbours of another race. For immigrants as neighbours, 9% in Australia and 3% in Brazil. Note: this is prejudice people admit to in a survey. It does not measure structural racism, which shows up in income, police violence and access to services. There is no reliable international racism index comparing both countries."
+    },
+    "num": {
+     "au": 4,
+     "br": 1,
+     "better": "low"
+    },
+    "links": [
+     {
+      "pt": "Love thy neighbour (KCL)",
+      "en": "Love thy neighbour (KCL)",
+      "u": "https://www.kcl.ac.uk/policy-institute/assets/love-thy-neighbour.pdf"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Povos originários",
+     "fonte": "Closing the Gap · Censo 2022",
+     "ed": "2020-22 · 2022",
+     "lider": "sem ranking",
+     "au": "8,8 anos a menos de vida",
+     "br": "1,69 milhão de indígenas",
+     "nota": "Na Austrália, homens aborígenes e das ilhas do Estreito de Torres vivem 8,8 anos a menos que os não indígenas, e a meta de fechar essa diferença até 2031 não está no caminho. Pessoas indígenas também são assassinadas a seis vezes a taxa nacional. No Brasil, os indígenas são 0,83% da população, e 63% vivem fora de terras demarcadas."
+    },
+    "en": {
+     "nome": "First Peoples",
+     "fonte": "Closing the Gap · 2022 Census",
+     "ed": "2020-22 · 2022",
+     "lider": "no ranking",
+     "au": "8.8 fewer years of life",
+     "br": "1.69 million Indigenous people",
+     "nota": "In Australia, Aboriginal and Torres Strait Islander men live 8.8 years less than non Indigenous men, and the target to close that gap by 2031 is not on track. Indigenous people are also murdered at six times the national rate. In Brazil, Indigenous people are 0.83% of the population, and 63% live outside demarcated lands."
+    },
+    "links": [
+     {
+      "u": "https://www.pc.gov.au/closing-the-gap-data/dashboard/outcome-area/long-and-healthy-lives/",
+      "pt": "Closing the Gap",
+      "en": "Closing the Gap"
+     },
+     {
+      "u": "https://www.aic.gov.au/publications/sr/sr58",
+      "pt": "AIC",
+      "en": "AIC"
+     },
+     {
+      "u": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/37565-brasil-tem-1-7-milhao-de-indigenas-e-mais-da-metade-deles-vive-na-amazonia-legal",
+      "pt": "Censo 2022 (IBGE)",
+      "en": "2022 Census (IBGE)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "seguranca",
+  "pt": {
+   "nome": "Segurança, trânsito e mulheres",
+   "abre": "A maior distância entre os dois países está aqui. Todas as linhas desta seção usam taxas, para que o tamanho da população não distorça a comparação."
+  },
+  "en": {
+   "nome": "Safety, roads and women"
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Paz e segurança",
+     "fonte": "Global Peace Index",
+     "ed": "2026",
+     "lider": "Islândia, nota 1,161",
+     "au": "20º",
+     "br": "124º",
+     "nota": "O Brasil saiu da faixa de baixo nível de paz e passou para a categoria média."
+    },
+    "en": {
+     "nome": "Peace and safety",
+     "fonte": "Global Peace Index",
+     "ed": "2026",
+     "lider": "Iceland, score 1.161",
+     "au": "20th",
+     "br": "124th",
+     "nota": "Brazil moved out of the low peace band into the medium category."
+    },
+    "rank": {
+     "au": 20,
+     "br": 124,
+     "total": 163
+    },
+    "links": [
+     {
+      "u": "https://www.visionofhumanity.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
+      "pt": "Global Peace Index 2026",
+      "en": "Global Peace Index 2026"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Homicídios",
+     "fonte": "AIC · Atlas da Violência (Ipea e FBSP)",
+     "ed": "2024-25 · 2024",
+     "lider": "sem ranking",
+     "au": "1,02 por 100 mil",
+     "br": "20,1 por 100 mil",
+     "nota": "Austrália: 279 vítimas entre julho de 2024 e junho de 2025; a taxa é da própria AIC. Brasil: 42.590 homicídios em 2024, a menor taxa em 11 anos, segundo o Atlas da Violência. Somando todas as mortes violentas intencionais, inclusive as causadas pela polícia, o Anuário de 2026 registra 19,1 por 100 mil em 2025."
+    },
+    "en": {
+     "nome": "Homicide",
+     "fonte": "AIC · Atlas of Violence (Ipea and FBSP)",
+     "ed": "2024-25 · 2024",
+     "lider": "no ranking",
+     "au": "1.02 per 100k",
+     "br": "20.1 per 100k",
+     "nota": "Australia: 279 victims between July 2024 and June 2025; the rate is AIC's own. Brazil: 42,590 homicides in 2024, the lowest rate in 11 years, according to the Atlas of Violence. Counting all intentional violent deaths, including those caused by police, the 2026 Yearbook records 19.1 per 100k in 2025."
+    },
+    "num": {
+     "au": 1.02,
+     "br": 20.1,
+     "better": "low"
+    },
+    "fator": {
+     "n": "20×",
+     "c": "br",
+     "pt": "mais homicídios por habitante no Brasil",
+     "en": "more homicides per person in Brazil"
+    },
+    "picto": {
+     "unit": 1,
+     "pt": "1 homicídio por 100 mil habitantes",
+     "en": "1 homicide per 100k people"
+    },
+    "links": [
+     {
+      "u": "https://www.aic.gov.au/publications/sr/sr58",
+      "pt": "Austrália (AIC)",
+      "en": "Australia (AIC)"
+     },
+     {
+      "u": "https://forumseguranca.org.br/wp-content/uploads/2026/05/atlas-violencia-2026-relatorio-completo.pdf",
+      "pt": "Brasil (Atlas da Violência)",
+      "en": "Brazil (Atlas of Violence)"
+     },
+     {
+      "u": "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf",
+      "pt": "Anuário 2026",
+      "en": "2026 Yearbook"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Insegurança, roubos e furtos",
+     "fonte": "Gallup, Law and Order Index (Global Safety Report)",
+     "ed": "2025 (pesquisa de 2024)",
+     "lider": "Tajiquistão, 97/100",
+     "au": "80/100",
+     "br": "74/100",
+     "nota": "O índice junta quatro perguntas feitas às pessoas: se confiam na polícia local, se se sentem seguras andando sozinhas à noite, e se tiveram dinheiro ou bens roubados ou foram agredidas no último ano. Quanto maior, mais segurança. Andar sozinho à noite: 66% se sentem seguros na Austrália e 51% no Brasil. Os registros policiais de roubos e furtos ficam de fora porque os dois países contam crimes de formas diferentes."
+    },
+    "en": {
+     "nome": "Insecurity, robbery and theft",
+     "fonte": "Gallup, Law and Order Index (Global Safety Report)",
+     "ed": "2025 (2024 survey)",
+     "lider": "Tajikistan, 97/100",
+     "au": "80/100",
+     "br": "74/100",
+     "nota": "The index combines four questions: whether people trust the local police, feel safe walking alone at night, and whether they had money or property stolen or were assaulted in the past year. Higher means safer. Walking alone at night: 66% feel safe in Australia and 51% in Brazil. Police records of robbery and theft are left out because the two countries count crimes differently."
+    },
+    "num": {
+     "au": 80,
+     "br": 74,
+     "ld": 97,
+     "better": "high"
+    },
+    "links": [
+     {
+      "pt": "Gallup Global Safety",
+      "en": "Gallup Global Safety",
+      "u": "https://www.gallup.com/analytics/356996/gallup-global-safety-research-centre.aspx"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Terrorismo e extremismo violento",
+     "fonte": "Institute for Economics and Peace, Global Terrorism Index",
+     "ed": "2026",
+     "lider": "maior impacto: Paquistão, 8,574",
+     "au": "3,732 · 31º",
+     "br": "0,909 · 62º",
+     "nota": "Mede o impacto do terrorismo de 0 (nenhum) a 10 (máximo), somando ataques, mortes, feridos e reféns dos últimos cinco anos. Quanto menor, melhor. A nota australiana subiu com o ataque terrorista em Bondi, em Sydney, em dezembro de 2025. Não existe um índice internacional de extremismo político em geral; este é o mais próximo."
+    },
+    "en": {
+     "nome": "Terrorism and violent extremism",
+     "fonte": "Institute for Economics and Peace, Global Terrorism Index",
+     "ed": "2026",
+     "lider": "highest impact: Pakistan, 8.574",
+     "au": "3.732 · 31st",
+     "br": "0.909 · 62nd",
+     "nota": "Measures the impact of terrorism from 0 (none) to 10 (highest), adding up attacks, deaths, injuries and hostages over five years. Lower is better. Australia's score rose with the terrorist attack at Bondi, in Sydney, in December 2025. There is no international index of political extremism in general; this is the closest one."
+    },
+    "num": {
+     "au": 3.732,
+     "br": 0.909,
+     "ld": 8.574,
+     "better": "low"
+    },
+    "links": [
+     {
+      "u": "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+      "pt": "GTI 2026",
+      "en": "GTI 2026"
+     },
+     {
+      "u": "https://www.nsw.gov.au/nsw-government/bondi-beach-attack",
+      "pt": "ataque em Bondi (governo de NSW)",
+      "en": "Bondi attack (NSW government)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Mortes no trânsito",
+     "fonte": "BITRE · DATASUS",
+     "ed": "12 meses até nov/2026 · 2025",
+     "lider": "sem ranking",
+     "au": "4,7 por 100 mil",
+     "br": "18,1 por 100 mil",
+     "nota": "Austrália: 1.306 mortes nos 12 meses até novembro de 2026. Brasil: 38.594 mortes em 2025, contando todos os meios de transporte (cálculo da taxa feito aqui)."
+    },
+    "en": {
+     "nome": "Road deaths",
+     "fonte": "BITRE · DATASUS",
+     "ed": "12 months to Nov 2026 · 2025",
+     "lider": "no ranking",
+     "au": "4.7 per 100k",
+     "br": "18.1 per 100k",
+     "nota": "Australia: 1,306 deaths in the 12 months to November 2026. Brazil: 38,594 deaths in 2025, counting all transport (rate calculated here)."
+    },
+    "num": {
+     "au": 4.7,
+     "br": 18.1,
+     "better": "low"
+    },
+    "fator": {
+     "n": "3,9×",
+     "c": "br",
+     "pt": "mais mortes no trânsito por habitante no Brasil",
+     "en": "more road deaths per person in Brazil"
+    },
+    "picto": {
+     "unit": 1,
+     "pt": "1 morte no trânsito por 100 mil habitantes",
+     "en": "1 road death per 100k people"
+    },
+    "links": [
+     {
+      "u": "https://datahub.roadsafety.gov.au/sites/default/files/documents/Road%20Deaths%20Australia%20Monthly%20Bulletin%20%E2%80%93%20Nov%202026.pdf",
+      "pt": "Austrália (BITRE)",
+      "en": "Australia (BITRE)"
+     },
+     {
+      "u": "http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10uf.def",
+      "pt": "Brasil (DATASUS)",
+      "en": "Brazil (DATASUS)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Feminicídio",
+     "fonte": "AIC · Fórum Brasileiro de Segurança Pública",
+     "ed": "2024-25 · 2025",
+     "lider": "sem ranking",
+     "au": "0,29 por 100 mil mulheres adultas",
+     "br": "1,4 por 100 mil mulheres",
+     "nota": "Austrália: 32 mulheres mortas por parceiro ou ex-parceiro entre julho de 2024 e junho de 2025, taxa da própria AIC sobre mulheres de 18 anos ou mais. Brasil: 1.571 feminicídios em 2025, cerca de 4,3 por dia. As medidas não são idênticas: a australiana conta só mortes por parceiro íntimo; a brasileira, assassinatos de mulheres por razão de gênero. Na Austrália, 22% das mulheres já sofreram violência sexual desde os 15 anos."
+    },
+    "en": {
+     "nome": "Femicide",
+     "fonte": "AIC · Brazilian Public Security Forum",
+     "ed": "2024-25 · 2025",
+     "lider": "no ranking",
+     "au": "0.29 per 100k adult women",
+     "br": "1.4 per 100k women",
+     "nota": "Australia: 32 women killed by a partner or former partner between July 2024 and June 2025, AIC's own rate over women aged 18 and over. Brazil: 1,571 femicides in 2025, about 4.3 a day. The measures are not identical: Australia's counts only intimate partner killings; Brazil's, killings of women for reasons of gender. In Australia, 22% of women have experienced sexual violence since age 15."
+    },
+    "num": {
+     "au": 0.29,
+     "br": 1.4,
+     "better": "low"
+    },
+    "fator": {
+     "n": "4,8×",
+     "c": "br",
+     "pt": "mais feminicídios por mulher no Brasil",
+     "en": "more femicides per woman in Brazil"
+    },
+    "picto": {
+     "unit": 0.1,
+     "pt": "0,1 morte por 100 mil mulheres",
+     "en": "0.1 death per 100k women"
+    },
+    "links": [
+     {
+      "u": "https://www.aic.gov.au/publications/sr/sr58",
+      "pt": "Austrália (AIC)",
+      "en": "Australia (AIC)"
+     },
+     {
+      "u": "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf",
+      "pt": "Brasil (Anuário)",
+      "en": "Brazil (Yearbook)"
+     },
+     {
+      "u": "https://www.abs.gov.au/statistics/people/crime-and-justice/sexual-violence/2021-22",
+      "pt": "violência sexual (ABS)",
+      "en": "sexual violence (ABS)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Igualdade de gênero",
+     "fonte": "Fórum Econômico Mundial",
+     "ed": "2026",
+     "lider": "Islândia, 93%",
+     "au": "8º",
+     "br": "72º",
+     "nota": "É a melhor posição da história da Austrália."
+    },
+    "en": {
+     "nome": "Gender equality",
+     "fonte": "World Economic Forum",
+     "ed": "2026",
+     "lider": "Iceland, 93%",
+     "au": "8th",
+     "br": "72nd",
+     "nota": "It is Australia's best ever position."
+    },
+    "rank": {
+     "au": 8,
+     "br": 72,
+     "total": 145
+    },
+    "links": [
+     {
+      "u": "https://www.weforum.org/publications/global-gender-gap-report-2026/in-full/benchmarking-gender-gaps-2026/",
+      "pt": "Fórum Econômico Mundial",
+      "en": "World Economic Forum"
+     },
+     {
+      "u": "https://www.pm.gov.au/media/australia-ranked-8th-global-gender-equality-rankings",
+      "pt": "Austrália",
+      "en": "Australia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "animais",
+  "pt": {
+   "nome": "Animais",
+   "abre": "Quanto cada país mata e come de animais, e quanto a lei protege os animais de criação."
+  },
+  "en": {
+   "nome": "Animals",
+   "abre": "How many animals each country kills and eats, and how well the law protects farmed animals."
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Animais mortos para consumo, por habitante",
+     "fonte": "FAO via Our World in Data · IBGE, Pesquisa Trimestral do Abate",
+     "ed": "2024",
+     "lider": "sem ranking",
+     "au": "≈ 27,1 por pessoa por ano",
+     "br": "≈ 30,7 por pessoa por ano",
+     "nota": "Para comparar igual, a conta inclui só as três espécies medidas nos dois países: bois, porcos e frangos (cálculo próprio). Frangos são quase tudo: 26,6 por australiano e 30,3 por brasileiro. A Austrália mata mais bois por pessoa (0,31 contra 0,18) e ainda abate 38 milhões de ovelhas, cerca de 1,4 por habitante, que o dado brasileiro não inclui. Somando todas as espécies, a Austrália chega a 29 animais por pessoa. Peixes não entram em nenhum dos dois números. Os dois países exportam muita carne, então isso mede o que cada um produz, não só o que come.",
+     "rel": "Em números absolutos, o Brasil mata cerca de 8,7 vezes mais: 6,55 bilhões de bois, porcos e frangos em 2024, contra 755 milhões na Austrália. Dividindo pela população, o Brasil ainda mata mais por pessoa, e leva o gol."
+    },
+    "en": {
+     "nome": "Animals killed for food, per person",
+     "fonte": "FAO via Our World in Data · IBGE quarterly slaughter survey",
+     "ed": "2024",
+     "lider": "no ranking",
+     "au": "≈ 27.1 per person a year",
+     "br": "≈ 30.7 per person a year",
+     "nota": "To compare like with like, the count includes only the three species measured in both countries: cattle, pigs and chickens (calculated here). Chickens are almost all of it: 26.6 per Australian and 30.3 per Brazilian. Australia kills more cattle per person (0.31 against 0.18) and also slaughters 38 million sheep, about 1.4 per person, which the Brazilian figure does not include. Counting all species, Australia reaches 29 animals per person. Fish are not in either number. Both countries export a lot of meat, so this measures what each produces, not only what it eats.",
+     "rel": "In absolute numbers Brazil kills about 8.7 times more: 6.55 billion cattle, pigs and chickens in 2024, against 755 million in Australia. Per person Brazil still kills more, and concedes the goal."
+    },
+    "num": {
+     "au": 27.1,
+     "br": 30.7,
+     "better": "low"
+    },
+    "picto": {
+     "unit": 1,
+     "pt": "1 animal morto por habitante em um ano",
+     "en": "1 animal killed per person in a year"
+    },
+    "links": [
+     {
+      "pt": "Austrália (FAO/OWID)",
+      "en": "Australia (FAO/OWID)",
+      "u": "https://ourworldindata.org/grapher/animals-slaughtered-for-meat"
+     },
+     {
+      "pt": "Brasil (IBGE)",
+      "en": "Brazil (IBGE)",
+      "u": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/42898-2024-registra-recorde-no-abate-de-bovinos-frangos-e-suinos.html"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Carne bovina por pessoa",
+     "fonte": "OCDE e FAO, Agricultural Outlook 2026-2035",
+     "ed": "2024",
+     "lider": "maior consumo: Argentina, 32,3 kg",
+     "au": "13,4 kg por ano",
+     "br": "22,9 kg por ano",
+     "nota": "Menor consumo conta como vantagem, já que significa menos animais mortos por pessoa. Inclui só carne bovina e de vitela."
+    },
+    "en": {
+     "nome": "Beef per person",
+     "fonte": "OECD and FAO, Agricultural Outlook 2026-2035",
+     "ed": "2024",
+     "lider": "highest: Argentina, 32.3 kg",
+     "au": "13.4 kg a year",
+     "br": "22.9 kg a year",
+     "nota": "Lower consumption counts as the advantage, since it means fewer animals killed per person. Beef and veal only."
+    },
+    "num": {
+     "au": 13.4,
+     "br": 22.9,
+     "ld": 32.3,
+     "better": "low"
+    },
+    "links": [
+     {
+      "u": "https://data-explorer.oecd.org/",
+      "pt": "OCDE Data Explorer",
+      "en": "OECD Data Explorer"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Crueldade com animais de criação",
+     "fonte": "Voiceless Animal Cruelty Index (VACI)",
+     "ed": "2020",
+     "lider": "menos cruéis: Índia e Tanzânia, empatadas em 1º",
+     "au": "49º de 50 · nota G",
+     "br": "43º de 50 · nota F",
+     "nota": "O índice compara os 50 maiores produtores de animais do mundo em três frentes: quantos animais cada país cria e mata por habitante, quanto consome de produtos de origem animal e quanto a lei protege os animais de criação. Quem explora mais fica mais embaixo e leva o gol. A Austrália divide com Belarus a pior nota do ranking, G. No consumo, a Austrália é a 50ª, a última; o Brasil é o 47º. Na proteção legal, o Brasil se sai melhor: 22º contra 34º."
+    },
+    "en": {
+     "nome": "Cruelty to farmed animals",
+     "fonte": "Voiceless Animal Cruelty Index (VACI)",
+     "ed": "2020",
+     "lider": "least cruel: India and Tanzania, tied 1st",
+     "au": "49th of 50 · grade G",
+     "br": "43rd of 50 · grade F",
+     "nota": "The index compares the world's 50 biggest animal producers on three fronts: how many animals each country raises and kills per person, how much it consumes in animal products and how well the law protects farmed animals. More exploitation means a lower place and conceding the goal. Australia shares the worst grade, G, with Belarus. On consumption Australia is 50th, the last; Brazil is 47th. On legal protection Brazil does better: 22nd against 34th."
+    },
+    "rank": {
+     "au": 49,
+     "br": 43,
+     "total": 50
+    },
+    "links": [
+     {
+      "u": "https://vaci.voiceless.org.au/countries/australia/",
+      "pt": "VACI Austrália",
+      "en": "VACI Australia"
+     },
+     {
+      "u": "https://vaci.voiceless.org.au/countries/brazil/",
+      "pt": "VACI Brasil",
+      "en": "VACI Brazil"
+     },
+     {
+      "u": "https://vaci.voiceless.org.au/",
+      "pt": "ranking completo",
+      "en": "full ranking"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Proteção legal dos animais de criação",
+     "fonte": "Voiceless Animal Cruelty Index (VACI), eixo Sanctioning Cruelty",
+     "ed": "2020",
+     "lider": "sem líder divulgado nesta parte",
+     "au": "34º de 50",
+     "br": "22º de 50",
+     "nota": "Esta parte do VACI olha só para a lei: quanto a legislação de cada país protege os animais de criação. O Brasil fica à frente. Na Austrália, as leis de bem-estar animal são estaduais e costumam abrir exceções para práticas da pecuária. A lei no papel não garante que ela seja cumprida."
+    },
+    "en": {
+     "nome": "Legal protection of farmed animals",
+     "fonte": "Voiceless Animal Cruelty Index (VACI), Sanctioning Cruelty",
+     "ed": "2020",
+     "lider": "no leader published for this part",
+     "au": "34th of 50",
+     "br": "22nd of 50",
+     "nota": "This part of VACI looks only at the law: how well each country's legislation protects farmed animals. Brazil comes out ahead. In Australia, animal welfare laws are set by the states and often carve out exceptions for livestock practices. A law on paper does not guarantee it is enforced."
+    },
+    "rank": {
+     "au": 34,
+     "br": 22,
+     "total": 50
+    },
+    "links": [
+     {
+      "pt": "VACI Austrália",
+      "en": "VACI Australia",
+      "u": "https://vaci.voiceless.org.au/countries/australia/"
+     },
+     {
+      "pt": "VACI Brasil",
+      "en": "VACI Brazil",
+      "u": "https://vaci.voiceless.org.au/countries/brazil/"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Proteção animal na lei",
+     "fonte": "World Animal Protection, Animal Protection Index",
+     "ed": "2020",
+     "lider": "Suécia, Reino Unido e Áustria (nenhum país tirou A)",
+     "au": "nota D",
+     "br": "nota D",
+     "nota": "A escala vai de A a G. Os dois países tiraram D. A Austrália recebeu E na proteção legal de animais de criação. Segundo a World Animal Protection, a nota do Brasil piorou desde a primeira edição, de 2014."
+    },
+    "en": {
+     "nome": "Animal protection in law",
+     "fonte": "World Animal Protection, Animal Protection Index",
+     "ed": "2020",
+     "lider": "Sweden, the UK and Austria (no country got an A)",
+     "au": "grade D",
+     "br": "grade D",
+     "nota": "The scale runs from A to G. Both countries got D. Australia got E for legal protection of farmed animals. According to World Animal Protection, Brazil's grade has worsened since the first edition, in 2014."
+    },
+    "links": [
+     {
+      "u": "https://api.worldanimalprotection.org/country/australia",
+      "pt": "Austrália",
+      "en": "Australia"
+     },
+     {
+      "u": "https://api.worldanimalprotection.org/country/brazil",
+      "pt": "Brasil",
+      "en": "Brazil"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ambiente",
+  "pt": {
+   "nome": "Meio ambiente",
+   "abre": "O desempenho ambiental geral, o ar que se respira, o carbono e o clima, a água que se gasta, quanto da natureza está protegido e o avanço nos objetivos de desenvolvimento sustentável."
+  },
+  "en": {
+   "nome": "Environment",
+   "abre": "Overall environmental performance, the air people breathe, carbon and climate, the water used, how much nature is protected and progress on the sustainable development goals."
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Desempenho ambiental",
+     "fonte": "Yale e Columbia, Environmental Performance Index",
+     "ed": "2026",
+     "lider": "Estônia, 74,79",
+     "au": "59,40 · 25º",
+     "br": "48,27 · 50º",
+     "nota": "Junta 47 indicadores de saúde ambiental, ecossistemas e clima, em 177 países. O Brasil vence em biodiversidade (56,88 contra 53,14) e em agricultura (58,76 contra 52,10). Em florestas, os dois vão muito mal, a Austrália pior (2,18 contra 9,90). A Austrália dispara na qualidade do ar, onde é a 6ª do mundo."
+    },
+    "en": {
+     "nome": "Environmental performance",
+     "fonte": "Yale and Columbia, Environmental Performance Index",
+     "ed": "2026",
+     "lider": "Estonia, 74.79",
+     "au": "59.40 · 25th",
+     "br": "48.27 · 50th",
+     "nota": "Combines 47 indicators of environmental health, ecosystems and climate, in 177 countries. Brazil wins on biodiversity (56.88 against 53.14) and agriculture (58.76 against 52.10). On forests both do very badly, Australia worse (2.18 against 9.90). Australia pulls ahead on air quality, where it is 6th in the world."
+    },
+    "rank": {
+     "au": 25,
+     "br": 50,
+     "total": 177
+    },
+    "links": [
+     {
+      "u": "https://epi.yale.edu/2026/downloads",
+      "pt": "EPI 2026",
+      "en": "EPI 2026"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Poluição do ar",
+     "fonte": "Banco Mundial, exposição média a PM2,5",
+     "ed": "2023",
+     "lider": "limite da OMS: 5 µg/m³",
+     "au": "6,4 µg/m³",
+     "br": "13,4 µg/m³",
+     "nota": "Concentração média anual de partículas finas no ar, as mais ligadas a doenças respiratórias e do coração. A referência é o limite recomendado pela OMS."
+    },
+    "en": {
+     "nome": "Air pollution",
+     "fonte": "World Bank, mean PM2.5 exposure",
+     "ed": "2023",
+     "lider": "WHO guideline: 5 µg/m³",
+     "au": "6.4 µg/m³",
+     "br": "13.4 µg/m³",
+     "nota": "Average annual concentration of fine particles in the air, the kind most linked to lung and heart disease. The reference is the WHO recommended limit."
+    },
+    "num": {
+     "au": 6.41,
+     "br": 13.38,
+     "ld": 5,
+     "better": "low"
+    },
+    "fator": {
+     "n": "2,1×",
+     "c": "br",
+     "pt": "mais poluição no ar que se respira no Brasil",
+     "en": "more air pollution in Brazil"
+    },
+    "links": [
+     {
+      "pt": "Banco Mundial",
+      "en": "World Bank",
+      "u": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=AU-BR"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Emissões de CO₂ por pessoa",
+     "fonte": "Banco Mundial",
+     "ed": "2024",
+     "lider": "sem ranking nesta fonte",
+     "au": "14,1 toneladas",
+     "br": "2,3 toneladas",
+     "nota": "Emissões de gases de efeito estufa por habitante, sem contar desmatamento e mudança no uso da terra. A Austrália queima muito carvão para gerar energia; a matriz elétrica brasileira é majoritariamente hidrelétrica. Se o desmatamento entrasse na conta, o número do Brasil subiria bastante."
+    },
+    "en": {
+     "nome": "CO₂ emissions per person",
+     "fonte": "World Bank",
+     "ed": "2024",
+     "lider": "no ranking in this source",
+     "au": "14.1 tonnes",
+     "br": "2.3 tonnes",
+     "nota": "Greenhouse gas emissions per person, not counting deforestation and land use change. Australia burns a lot of coal for power; Brazil's electricity is mostly hydro. If deforestation were counted, Brazil's number would rise considerably."
+    },
+    "num": {
+     "au": 14.1,
+     "br": 2.3,
+     "better": "low"
+    },
+    "fator": {
+     "n": "6×",
+     "c": "au",
+     "pt": "mais CO₂ por pessoa na Austrália",
+     "en": "more CO₂ per person in Australia"
+    },
+    "links": [
+     {
+      "pt": "Banco Mundial",
+      "en": "World Bank",
+      "u": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AU-BR"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Política climática",
+     "fonte": "Germanwatch, NewClimate e CAN, Climate Change Performance Index",
+     "ed": "2027 (publicado em novembro de 2026)",
+     "lider": "Dinamarca, 4º (as três primeiras posições ficam vazias)",
+     "au": "54º · muito baixo",
+     "br": "21º · médio",
+     "nota": "Avalia 64 grandes emissores mais a União Europeia em emissões, energia renovável, uso de energia e política climática. Nas emissões, os dois quase empatam. O Brasil abre vantagem com a eletricidade limpa, cerca de 89% em 2025, e com a política climática. A Austrália recebe nota muito baixa no uso de energia e não tem plano para deixar os combustíveis fósseis. Um quinto da nota é a avaliação de especialistas sobre a política de cada país."
+    },
+    "en": {
+     "nome": "Climate policy",
+     "fonte": "Germanwatch, NewClimate and CAN, Climate Change Performance Index",
+     "ed": "2027 (published November 2026)",
+     "lider": "Denmark, 4th (the top three places are left empty)",
+     "au": "54th · very low",
+     "br": "21st · medium",
+     "nota": "Rates 64 large emitters plus the European Union on emissions, renewable energy, energy use and climate policy. On emissions the two are almost tied. Brazil pulls ahead with clean electricity, about 89% in 2025, and with climate policy. Australia is rated very low on energy use and has no plan to phase out fossil fuels. A fifth of the score is expert assessment of each country's policy."
+    },
+    "rank": {
+     "au": 54,
+     "br": 21,
+     "total": 68
+    },
+    "links": [
+     {
+      "u": "https://ccpi.org/ranking/",
+      "pt": "CCPI 2027",
+      "en": "CCPI 2027"
+     },
+     {
+      "u": "https://ccpi.org/country/aus/",
+      "pt": "CCPI Austrália",
+      "en": "CCPI Australia"
+     },
+     {
+      "u": "https://ccpi.org/country/bra/",
+      "pt": "CCPI Brasil",
+      "en": "CCPI Brazil"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Preparo para a mudança climática",
+     "fonte": "Universidade de Notre Dame, ND-GAIN",
+     "ed": "2026 (dados de 2024)",
+     "lider": "Noruega, 71,8",
+     "au": "67,9 · 10º",
+     "br": "50,7 · 72º",
+     "nota": "Combina a vulnerabilidade de cada país à mudança do clima com a capacidade de se adaptar, em 190 países. A exposição ao clima é parecida nos dois (0,449 na Austrália e 0,508 no Brasil). A diferença está no preparo, que depende muito de governo e economia: 0,658 contra 0,381. As posições foram calculadas a partir da planilha oficial."
+    },
+    "en": {
+     "nome": "Climate readiness",
+     "fonte": "University of Notre Dame, ND-GAIN",
+     "ed": "2026 (2024 data)",
+     "lider": "Norway, 71.8",
+     "au": "67.9 · 10th",
+     "br": "50.7 · 72nd",
+     "nota": "Combines each country's vulnerability to climate change with its capacity to adapt, in 190 countries. Exposure to climate is similar for both (0.449 in Australia and 0.508 in Brazil). The gap is in readiness, which depends heavily on government and the economy: 0.658 against 0.381. Positions were calculated from the official data file."
+    },
+    "rank": {
+     "au": 10,
+     "br": 72,
+     "total": 190
+    },
+    "links": [
+     {
+      "u": "https://gain.nd.edu/our-work/country-index/download-data/",
+      "pt": "ND-GAIN",
+      "en": "ND-GAIN"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Consumo de água por pessoa",
+     "fonte": "Banco Mundial (FAO Aquastat)",
+     "ed": "2022",
+     "lider": "sem ranking nesta fonte",
+     "au": "≈ 450 m³ por ano",
+     "br": "≈ 330 m³ por ano",
+     "nota": "Água doce retirada de rios, lagos e aquíferos para tudo: agricultura, indústria e uso doméstico. A irrigação é a maior parte nos dois países. Usar menos água por pessoa conta como vantagem.",
+     "rel": "Totais: 11,6 bilhões de m³ na Austrália e 67,9 bilhões no Brasil. Dividindo pela população de 2022, o australiano usa cerca de 450 m³ por ano e o brasileiro cerca de 330 (cálculo próprio)."
+    },
+    "en": {
+     "nome": "Water use per person",
+     "fonte": "World Bank (FAO Aquastat)",
+     "ed": "2022",
+     "lider": "no ranking in this source",
+     "au": "≈ 450 m³ a year",
+     "br": "≈ 330 m³ a year",
+     "nota": "Fresh water taken from rivers, lakes and aquifers for everything: farming, industry and households. Irrigation is the biggest share in both countries. Using less water per person counts as the advantage.",
+     "rel": "Totals: 11.6 billion m³ in Australia and 67.9 billion in Brazil. Divided by the 2022 population, Australians use about 450 m³ a year and Brazilians about 330 (calculated here)."
+    },
+    "abs": true,
+    "num": {
+     "au": 450,
+     "br": 330,
+     "better": "low"
+    },
+    "links": [
+     {
+      "pt": "Banco Mundial",
+      "en": "World Bank",
+      "u": "https://data.worldbank.org/indicator/ER.H2O.FWTL.K3?locations=AU-BR"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Natureza protegida",
+     "fonte": "Banco Mundial · Protected Planet (UNEP-WCMC e IUCN)",
+     "ed": "2025",
+     "lider": "meta global: 30% até 2030",
+     "au": "22% do território",
+     "br": "30,6% do território",
+     "nota": "Parte da área terrestre dentro de parques nacionais e outras áreas protegidas. O Brasil já passa da meta global de 30% até 2030, do acordo de biodiversidade de Kunming-Montreal. Contar parques nacionais engana: o Brasil tem 77, todos federais. Na Austrália, a maioria dos parques nacionais é criada pelos estados e eles somam centenas, entre mais de 11 mil áreas protegidas no total."
+    },
+    "en": {
+     "nome": "Protected nature",
+     "fonte": "World Bank · Protected Planet (UNEP-WCMC and IUCN)",
+     "ed": "2025",
+     "lider": "global target: 30% by 2030",
+     "au": "22% of the land",
+     "br": "30.6% of the land",
+     "nota": "Share of land inside national parks and other protected areas. Brazil already exceeds the global 30% by 2030 target of the Kunming-Montreal biodiversity agreement. Counting national parks is misleading: Brazil has 77, all federal. In Australia most national parks are created by the states and they number in the hundreds, among more than 11,000 protected areas."
+    },
+    "num": {
+     "au": 22,
+     "br": 30.6,
+     "better": "high"
+    },
+    "links": [
+     {
+      "u": "https://data.worldbank.org/indicator/ER.LND.PTLD.ZS?locations=AU-BR",
+      "pt": "Banco Mundial",
+      "en": "World Bank"
+     },
+     {
+      "u": "https://www.protectedplanet.net/country/AUS",
+      "pt": "Protected Planet AU",
+      "en": "Protected Planet AU"
+     },
+     {
+      "u": "https://www.protectedplanet.net/country/BRA",
+      "pt": "Protected Planet BR",
+      "en": "Protected Planet BR"
+     },
+     {
+      "u": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+      "pt": "parques nacionais (MMA)",
+      "en": "national parks (MMA)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Desenvolvimento sustentável (ODS)",
+     "fonte": "ONU, rede SDSN, Sustainable Development Report",
+     "ed": "2026",
+     "lider": "Finlândia, 87,40",
+     "au": "79,02 · 29º",
+     "br": "74,21 · 53º",
+     "nota": "Mede o avanço nos 17 Objetivos de Desenvolvimento Sustentável da ONU, em 169 países. O Brasil vence de longe em ação climática (93,5 contra 28,9), energia (91,5 contra 74,1) e consumo responsável (79,4 contra 60,6). A Austrália dispara em redução das desigualdades: 79,9 contra 16,1."
+    },
+    "en": {
+     "nome": "Sustainable development (SDGs)",
+     "fonte": "UN SDSN, Sustainable Development Report",
+     "ed": "2026",
+     "lider": "Finland, 87.40",
+     "au": "79.02 · 29th",
+     "br": "74.21 · 53rd",
+     "nota": "Measures progress on the UN's 17 Sustainable Development Goals, in 169 countries. Brazil wins by far on climate action (93.5 against 28.9), energy (91.5 against 74.1) and responsible consumption (79.4 against 60.6). Australia pulls away on reducing inequality: 79.9 against 16.1."
+    },
+    "rank": {
+     "au": 29,
+     "br": 53,
+     "total": 169
+    },
+    "links": [
+     {
+      "u": "https://dashboards.sdgindex.org/rankings",
+      "pt": "SDG Index 2026",
+      "en": "SDG Index 2026"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "esporte",
+  "pt": {
+   "nome": "Esporte",
+   "abre": "O desempenho olímpico, que mostra bem como o tamanho da população muda a leitura dos números, e o futebol, o esporte mais popular do mundo."
+  },
+  "en": {
+   "nome": "Sport",
+   "abre": "Olympic results, which show how population size changes how numbers read, and football, the most popular sport in the world."
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "Medalhas olímpicas (Paris 2024)",
+     "fonte": "Quadro final dos Jogos de Paris",
+     "ed": "2024",
+     "lider": "EUA, 126 medalhas (40 ouros)",
+     "au": "53 medalhas · 4º",
+     "br": "20 medalhas · 20º",
+     "nota": "Austrália: 18 ouros, 19 pratas e 16 bronzes. Brasil: 3 ouros, 7 pratas e 10 bronzes. A posição no quadro segue o número de ouros.",
+     "rel": "As barras mostram medalhas por milhão de habitantes (cálculo próprio): 1,9 na Austrália e menos de 0,1 no Brasil. Proporcionalmente, a Austrália ganha cerca de 20 vezes mais medalhas."
+    },
+    "en": {
+     "nome": "Olympic medals (Paris 2024)",
+     "fonte": "Paris 2024 final medal table",
+     "ed": "2024",
+     "lider": "USA, 126 medals (40 gold)",
+     "au": "53 medals · 4th",
+     "br": "20 medals · 20th",
+     "nota": "Australia: 18 gold, 19 silver and 16 bronze. Brazil: 3 gold, 7 silver and 10 bronze. The table position follows the number of golds.",
+     "rel": "Medals per million people (calculated here): 1.9 in Australia and under 0.1 in Brazil. Proportionally, Australia wins about 20 times more medals."
+    },
+    "abs": true,
+    "num": {
+     "au": 1.9,
+     "br": 0.094,
+     "better": "high"
+    },
+    "fator": {
+     "n": "20×",
+     "c": "au",
+     "pt": "mais medalhas por habitante na Austrália",
+     "en": "more medals per person in Australia"
+    },
+    "links": [
+     {
+      "u": "https://www.olympics.com/en/olympic-games/paris-2024/medals",
+      "pt": "quadro final",
+      "en": "final table"
+     },
+     {
+      "u": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release",
+      "pt": "população AU (ABS)",
+      "en": "AU population (ABS)"
+     },
+     {
+      "u": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026",
+      "pt": "população BR (IBGE)",
+      "en": "BR population (IBGE)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Futebol",
+     "fonte": "FIFA/Coca-Cola Men's World Ranking",
+     "ed": "atualização de 25 de novembro de 2026",
+     "lider": "Espanha, 2.004,48 pontos",
+     "au": "27º · 1.576,90 pontos",
+     "br": "6º · 1.800,91 pontos",
+     "rel": "Títulos e prêmios são totais, então quem decide o lance é o ranking da FIFA, que mede a força atual de cada seleção pelos resultados dos jogos.",
+     "nota": "O Brasil é o maior campeão da Copa do Mundo, com cinco títulos (1958, 1962, 1970, 1994 e 2002), e o melhor jogador do mundo eleito pela FIFA foi brasileiro nove vezes: Romário, Ronaldo (três vezes), Rivaldo, Ronaldinho (duas), Kaká e Vinícius Júnior, em 2024. A Austrália nunca ganhou a Copa nem o prêmio, mas chegou ao mata-mata em 2006, 2022 e 2026. Em 2006 os dois se enfrentaram pela única vez numa Copa, e deu Brasil, 2 a 0. Na Copa de 2026, a Austrália caiu para o Egito nos pênaltis e o Brasil parou nas oitavas, diante da Noruega. No primeiro jogo depois da Copa, um amistoso em Townsville em setembro de 2026, ficou 1 a 1."
+    },
+    "en": {
+     "nome": "Football",
+     "fonte": "FIFA/Coca-Cola Men's World Ranking",
+     "ed": "25 November 2026 update",
+     "lider": "Spain, 2,004.48 points",
+     "au": "27th · 1,576.90 points",
+     "br": "6th · 1,800.91 points",
+     "rel": "Titles and awards are totals, so the play is decided by the FIFA ranking, which measures each team's current strength from match results.",
+     "nota": "Brazil is the most successful nation in World Cup history, with five titles (1958, 1962, 1970, 1994 and 2002), and FIFA's best player in the world has been Brazilian nine times: Romário, Ronaldo (three times), Rivaldo, Ronaldinho (twice), Kaká and Vinícius Júnior, in 2024. Australia has never won the World Cup or the award, but reached the knockout stage in 2006, 2022 and 2026. In 2006 the two met for the only time at a World Cup, and Brazil won 2–0. At the 2026 World Cup, Australia went out to Egypt on penalties and Brazil stopped in the round of 16, against Norway. In the first match after the tournament, a friendly in Townsville in September 2026, it ended 1–1."
+    },
+    "rank": {
+     "au": 27,
+     "br": 6,
+     "total": 211
+    },
+    "links": [
+     {
+      "u": "https://inside.fifa.com/fifa-rankings/world-ranking/men",
+      "pt": "ranking da FIFA",
+      "en": "FIFA ranking"
+     },
+     {
+      "u": "https://inside.fifa.com/en/fifa-rankings/world-ranking/AUS?gender=men",
+      "pt": "FIFA, Austrália",
+      "en": "FIFA, Australia"
+     },
+     {
+      "u": "https://en.wikipedia.org/wiki/FIFA_World_Player_of_the_Year",
+      "pt": "melhor do mundo até 2009",
+      "en": "world player to 2009"
+     },
+     {
+      "u": "https://en.wikipedia.org/wiki/The_Best_FIFA_Men%27s_Player",
+      "pt": "The Best FIFA",
+      "en": "The Best FIFA"
+     },
+     {
+      "u": "https://socceroos.com.au/news/socceroos-discover-latest-fifa-ranking-following-world-cup",
+      "pt": "Socceroos na Copa de 2026",
+      "en": "Socceroos at the 2026 World Cup"
+     },
+     {
+      "u": "https://www.opovo.com.br/esportes/futebol/2026/09/25/brasil-fica-no-1-a-1-com-a-australia-no-1-jogo-pos-copa-do-mundo.html",
+      "pt": "amistoso de 2026",
+      "en": "2026 friendly"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gente",
+  "pt": {
+   "nome": "Gente e território",
+   "abre": "Quantas pessoas vivem em cada país e quanto espaço há para cada uma."
+  },
+  "en": {
+   "nome": "People and land"
+  },
+  "rows": [
+   {
+    "pt": {
+     "nome": "População",
+     "fonte": "ABS · IBGE",
+     "ed": "2026",
+     "lider": "sem ranking",
+     "au": "28,0 milhões",
+     "br": "214,2 milhões",
+     "nota": "O Brasil tem cerca de 7,6 vezes mais habitantes. Use essa proporção para ler qualquer número absoluto desta página."
+    },
+    "en": {
+     "nome": "Population",
+     "fonte": "ABS · IBGE",
+     "ed": "2026",
+     "lider": "no ranking",
+     "au": "28.0 million",
+     "br": "214.2 million",
+     "nota": "Brazil has about 7.6 times more people. Keep that ratio in mind when reading any absolute number on this page."
+    },
+    "num": {
+     "au": 28.0,
+     "br": 214.2,
+     "better": "none"
+    },
+    "fator": {
+     "n": "7,6×",
+     "c": "br",
+     "pt": "mais habitantes no Brasil",
+     "en": "more people in Brazil"
+    },
+    "links": [
+     {
+      "u": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release",
+      "pt": "população AU (ABS)",
+      "en": "AU population (ABS)"
+     },
+     {
+      "u": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026",
+      "pt": "população BR (IBGE)",
+      "en": "BR population (IBGE)"
+     }
+    ]
+   },
+   {
+    "pt": {
+     "nome": "Área por pessoa",
+     "fonte": "cálculo próprio",
+     "ed": "2026",
+     "lider": "sem ranking",
+     "au": "≈ 27,5 hectares",
+     "br": "≈ 4 hectares",
+     "nota": "Área do país dividida pela população: 7,69 milhões de km² e 28,0 milhões de pessoas na Austrália; 8,51 milhões de km² e 214,2 milhões no Brasil."
+    },
+    "en": {
+     "nome": "Land per person",
+     "fonte": "own calculation",
+     "ed": "2026",
+     "lider": "no ranking",
+     "au": "≈ 27.5 hectares",
+     "br": "≈ 4 hectares",
+     "nota": "Country area divided by population: 7.69 million km² and 28.0 million people in Australia; 8.51 million km² and 214.2 million in Brazil."
+    },
+    "num": {
+     "au": 27.5,
+     "br": 4.0,
+     "better": "none"
+    },
+    "fator": {
+     "n": "6,9×",
+     "c": "au",
+     "pt": "mais espaço por pessoa na Austrália",
+     "en": "more space per person in Australia"
+    },
+    "links": [
+     {
+      "u": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release",
+      "pt": "população AU (ABS)",
+      "en": "AU population (ABS)"
+     },
+     {
+      "u": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026",
+      "pt": "população BR (IBGE)",
+      "en": "BR population (IBGE)"
+     },
+     {
+      "u": "https://ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories",
+      "pt": "área AU (Geoscience Australia)",
+      "en": "AU area (Geoscience Australia)"
+     },
+     {
+      "u": "https://www.ibge.gov.br/apps/quadrogeografico/pdf/qg_2025_000_Brasil.pdf",
+      "pt": "área BR (IBGE)",
+      "en": "BR area (IBGE)"
+     }
+    ]
+   }
+  ]
+ }
+]
