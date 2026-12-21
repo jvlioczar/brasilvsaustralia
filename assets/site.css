@@ -279,3 +279,9 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 16px)}
 /* Goal shout fits narrow screens */
 .call .grito{max-width:100%; overflow-wrap:anywhere}
 @media (max-width:640px){.call .grito{font-size:clamp(30px,9vw,40px); font-stretch:calc(70% + var(--s) * 40%)}}
+
+/* Score boxes: proportional digits, centred in a box of fixed width, so the ink sits in the middle */
+.sc b,.final-big .n,.iv-s b{font-variant-numeric:lining-nums proportional-nums; display:inline-flex; justify-content:center; align-items:center; text-align:center; box-sizing:content-box}
+.sc b{min-width:1.15em}
+.final-big .n{min-width:1.1em}
+.iv-s b{min-width:1.1em; padding-inline:.12em}
