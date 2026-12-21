@@ -285,3 +285,18 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 16px)}
 .sc b{min-width:1.15em}
 .final-big .n{min-width:1.1em}
 .iv-s b{min-width:1.1em; padding-inline:.12em}
+/* Vertical centring: trim the line box to the digit height (cap to baseline), then equal padding above and below */
+.sc b,.final-big .n,.iv-s b{display:inline-block; line-height:1; text-box:trim-both cap alphabetic}
+.sc b{padding:7px 8px}
+.final-big .n{padding:.13em .14em}
+.iv-s b{padding:.14em .14em}
+@supports not (text-box:trim-both cap alphabetic){
+  .sc b{padding:2px 8px 0}
+  .final-big .n{padding:.02em .14em 0}
+  .iv-s b{padding:.03em .14em 0}
+}
+/* Half time card: names and boxes share one line without overlapping */
+.iv-s{gap:8px; font-size:17px}
+.iv-s b{min-width:0; padding:.14em .22em; font-size:46px}
+.iv-s span{flex-shrink:0}
+@supports not (text-box:trim-both cap alphabetic){.iv-s b{padding:.03em .22em 0}}
