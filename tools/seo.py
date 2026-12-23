@@ -3,7 +3,7 @@ match's own numbers), JSON-LD (WebPage, Dataset, FAQPage), llms.txt, llms-full.t
 robots.txt and sitemap.xml. Imported by build.py."""
 import json, re
 
-HOJE = '2026-12-21'
+HOJE = '2026-12-24'
 ORG_FULL = {'@type': 'Organization', '@id': 'https://biblioverse.org/#org', 'name': 'BiblioVerse', 'url': 'https://biblioverse.org/',
             'logo': 'https://biblioverse.org/images/logo.png', 'sameAs': ['https://www.linkedin.com/company/biblioverse.org']}
 ORG = {'@id': 'https://biblioverse.org/#org'}
