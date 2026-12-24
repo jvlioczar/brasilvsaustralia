@@ -354,6 +354,7 @@ def pagina(lang):
 <script src="https://biblioverse.org/superbar_specials.js" defer></script>
 </head>
 <body>
+{seo.BARRA}
 <a class="skip" href="#jogo">{E(T['cta'])}</a>
 <header class="placar" aria-label="{E('Placar' if lang == 'pt' else 'Scoreboard')}">
   <div class="placar-in">

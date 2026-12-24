@@ -150,6 +150,7 @@ def arquivos(R, DATA, DOMINIO, UI, montar):
     urls = [(DOMINIO, 'pt-BR'), (DOMINIO + 'en/', 'en')]
     alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for u, h in urls) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{DOMINIO}"/>'
     sm = ''.join(f'<url><loc>{u}</loc><lastmod>{HOJE}</lastmod>{alts}</url>' for u, _ in urls)
+    sm += f"<url><loc>{DOMINIO}{PRIV['pt']['arq']}</loc></url><url><loc>{DOMINIO}en/{PRIV['en']['arq']}</loc></url>"  # privacidade, sem data
     (R / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
                                    + sm + '</urlset>\n', encoding='utf-8')
 
@@ -172,6 +173,10 @@ PRIV = {
               'External links: every play links to the sources of its numbers. When you open one, that site\'s privacy policy applies.',
               'Last updated: 21 December 2026.']},
 }
+
+
+# Barra dos projetos especiais da BiblioVerse; o espaço dela já fica reservado no site.css (--bv)
+BARRA = '''<!-- BiblioVerse Superbar --><nav id="bvbar" class="bvbar" data-current="brasilvsaustralia" data-bar="specials" data-offset="none" data-bg="#121A33" data-fg="#ffffff" data-accent="#1F49C7" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:#121A33"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>'''
 
 
 def paginas_extras(R, DOMINIO, E):
@@ -198,8 +203,10 @@ def paginas_extras(R, DOMINIO, E):
 <link rel="apple-touch-icon" href="{raiz}apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,500..900&family=Kumbh+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="{raiz}assets/site.css">
+<script src="https://biblioverse.org/superbar_specials.js" defer></script>
 </head>
 <body>
+{BARRA}
 <a class="skip" href="#conteudo">{E('Pular para o conteúdo' if lang == 'pt' else 'Skip to content')}</a>
 <main class="simples" id="conteudo"><p><a href="{raiz or './'}">{E(P['volta'])}</a></p><h1>{E(P['h'])}</h1>{corpo}</main>
 <footer class="rodape"><p>© 2026 BiblioVerse · <a href="{P['arq']}">{E(P['h'])}</a></p></footer>
@@ -218,8 +225,10 @@ def paginas_extras(R, DOMINIO, E):
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,500..900&family=Kumbh+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
+<script src="https://biblioverse.org/superbar_specials.js" defer></script>
 </head>
 <body>
+''' + BARRA + '''
 <main class="simples"><h1>Bola fora</h1><p>Esta página não existe. <a href="/">Voltar para a partida</a>.</p>
 <h2>Ball out of play</h2><p>This page does not exist. <a href="/en/">Back to the match</a>.</p></main>
 </body>
